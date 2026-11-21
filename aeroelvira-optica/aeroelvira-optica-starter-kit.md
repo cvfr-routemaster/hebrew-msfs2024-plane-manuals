@@ -29,7 +29,7 @@
 
 <p dir="rtl">לכן הפחתת כוח יכולה להאט את המטוס במהירות, ורגישותו לסחיפה ברוח מורגשת יותר מאשר בססנה. יחס הגלישה המשוער שלו מעט פחות טוב. לעומת זאת, בקרבת הקרקע הכנף הנמוכה ואפקט הקרקע מעודדים ציפה: הגעה מהירה מדי עלולה להאריך מאוד את ההצפה. שמור על מהירות גישה מתאימה והימנע מניסיון להצמיד את המטוס למסלול.</p>
 
-<p dir="rtl">מדפי האופטיקה מגיעים עד <span dir="ltr">50°</span>, לעומת <span dir="ltr">30°</span> בססנה <span dir="ltr">172SP</span>. במצב מדפים גדול הגרר עולה מאוד ונדרש יותר כוח לשמירת הנתיב והמהירות. מגבלת המהירות היא <span dir="ltr">110&nbsp;KIAS&nbsp;[204&nbsp;kph]</span> במצב <span dir="ltr">10°</span>, וכבר במעבר ל־<span dir="ltr">20°</span> היא יורדת ל־<span dir="ltr">90&nbsp;KIAS&nbsp;[167&nbsp;kph]</span>.</p>
+<p dir="rtl">מדפי האופטיקה מגיעים עד <span dir="ltr">50°</span>, לעומת <span dir="ltr">30°</span> בססנה <span dir="ltr">172SP</span>. במצב מדפים גדול הגרר עולה מאוד ונדרש יותר כוח לשמירת הנתיב והמהירות. מגבלת המהירות היא <span dir="rtl"><span dir="ltr">110&nbsp;KIAS</span>&nbsp;<span dir="ltr">[204&nbsp;kph]</span></span> במצב <span dir="ltr">10°</span>, וכבר במעבר ל־<span dir="ltr">20°</span> היא יורדת ל־<span dir="rtl"><span dir="ltr">90&nbsp;KIAS</span>&nbsp;<span dir="ltr">[167&nbsp;kph]</span></span>.</p>
 
 ### תגובת הגאים וכוח במהירות נמוכה
 
@@ -55,7 +55,7 @@
 
 <p dir="rtl">המנוע מאחור, בתוך אזור סגור, ונוטה להתחמם יותר ממנוע החרטום של הססנה, הפוגש את זרם האוויר ישירות. עקוב אחרי סל״ד, לחץ סעפת, לחץ דלק, לחץ שמן וטמפרטורת שמן, במיוחד בהסעה ממושכת, בטיפוס ובטיסה איטית עם כוח.</p>
 
-<p dir="rtl">טמפרטורת ראשי הצילינדרים היא <span dir="ltr">CHT (Cylinder Head Temperature)</span>; טמפרטורת גזי הפליטה היא <span dir="ltr">EGT (Exhaust Gas Temperature)</span>. הראשונה מסייעת לנטר את עומס החום במנוע, והשנייה מסייעת בהערכת פעולת התערובת. מד לחץ הסעפת מציג את הלחץ בצנרת היניקה, לצד קריאת הסל״ד.</p>
+<p dir="rtl">טמפרטורת ראשי הצילינדרים היא <span dir="rtl"><span dir="ltr">CHT</span> <span dir="ltr">(Cylinder Head Temperature)</span></span>; טמפרטורת גזי הפליטה היא <span dir="rtl"><span dir="ltr">EGT</span> <span dir="ltr">(Exhaust Gas Temperature)</span></span>. הראשונה מסייעת לנטר את עומס החום במנוע, והשנייה מסייעת בהערכת פעולת התערובת. מד לחץ הסעפת מציג את הלחץ בצנרת היניקה, לצד קריאת הסל״ד.</p>
 
 <p dir="rtl">ה-<span dir="ltr">CHT</span> הוא נתון קריטי – אפילו שמנוע זהה במטוס אחר יכול לפעול ללא הפסקה בסל"ד מירבי, יש לשמור את ה-<span dir="ltr">CHT</span> מתחת למקסימום ולכן לא טסים עם כוח מלא כל הזמן, במיוחד בטמפרטורה סביבתית גבוהה (כגון הערבה בקיץ).</p>
 
@@ -72,9 +72,9 @@
 <p dir="rtl">משקולות האף וזבורית קורות הזנב הן אמצעים נפרדים. משקולות האף מיועדות למצב של טייס בלבד; זבורית הזנב מיועדת לצוות מלא, כלומר טייס ושני נוסעים. הכמות בפועל תלויה במשקל יושבי התא, בדלק ובהעמסה כולה.</p>
 
 <ul dir="rtl">
-<li dir="rtl"><strong>משקולות אף:</strong> עד שש משקולות של <span dir="ltr">7&nbsp;lb&nbsp;[3.18&nbsp;kg]</span> כל אחת; עד <span dir="ltr">42&nbsp;lb&nbsp;[19.05&nbsp;kg]</span> בסך הכול.</li>
-<li dir="rtl"><strong>זבורית זנב שמאל:</strong> עד <span dir="ltr">21&nbsp;lb&nbsp;[9.53&nbsp;kg]</span>, בתצורת צוות מלא.</li>
-<li dir="rtl"><strong>זבורית זנב ימין:</strong> עד <span dir="ltr">21&nbsp;lb&nbsp;[9.53&nbsp;kg]</span>, בתצורת צוות מלא.</li>
+<li dir="rtl"><strong>משקולות אף:</strong> עד שש משקולות של <span dir="rtl"><span dir="ltr">7&nbsp;lb</span>&nbsp;<span dir="ltr">[3.18&nbsp;kg]</span></span> כל אחת; עד <span dir="rtl"><span dir="ltr">42&nbsp;lb</span>&nbsp;<span dir="ltr">[19.05&nbsp;kg]</span></span> בסך הכול.</li>
+<li dir="rtl"><strong>זבורית זנב שמאל:</strong> עד <span dir="rtl"><span dir="ltr">21&nbsp;lb</span>&nbsp;<span dir="ltr">[9.53&nbsp;kg]</span></span>, בתצורת צוות מלא.</li>
+<li dir="rtl"><strong>זבורית זנב ימין:</strong> עד <span dir="rtl"><span dir="ltr">21&nbsp;lb</span>&nbsp;<span dir="ltr">[9.53&nbsp;kg]</span></span>, בתצורת צוות מלא.</li>
 </ul>
 
 <p dir="rtl">ב־<span dir="ltr">MSFS 2024</span> משנים נוסעים, דלק וזבורית במסכי ההעמסה של תיק הטיסה האלקטרוני <span dir="ltr">(EFB, Electronic Flight Bag)</span>. בדוק את ההעמסה מול מעטפת מרכז הכובד. כמויות הזבורית שלעיל מתארות את המתקנים הזמינים במודול, ולא הוראה להוסיף תמיד את הכמות המרבית.</p>
@@ -85,7 +85,7 @@
 
 ## קשר ללא כיסוי בקרה
 
-<p dir="rtl"><span dir="ltr">CTAF (Common Traffic Advisory Frequency)</span> הוא תדר לתיאום בין טייסים בסביבת שדה כשאין שירות בקרה מתאים. בהמשך משתמשים בכיתוב <span dir="ltr">UNICOM/CTAF</span>; הערוץ בפועל תלוי באזור ובנוהל המקומי. השתמש ב־<span dir="ltr">UNICOM</span> באזור שבו <span dir="ltr">CTAF</span> אינו קיים/בשימוש.</p>
+<p dir="rtl"><span dir="rtl"><span dir="ltr">CTAF</span> <span dir="ltr">(Common Traffic Advisory Frequency)</span></span> הוא תדר לתיאום בין טייסים בסביבת שדה כשאין שירות בקרה מתאים. בהמשך משתמשים בכיתוב <span dir="ltr">UNICOM/CTAF</span>; הערוץ בפועל תלוי באזור ובנוהל המקומי. השתמש ב־<span dir="ltr">UNICOM</span> באזור שבו <span dir="ltr">CTAF</span> אינו קיים/בשימוש.</p>
 
 <p dir="rtl">הבד״חים ערוכים להפעלת הטרנספונדר לפי נוהל הקרקע המשמש בשדות כגון נתב״ג ורמון. בשדות אחרים פעל לפי הנוהל המקומי והוראות הבקרה.</p>
 
@@ -139,18 +139,18 @@
 <tbody>
 <tr>
 <td dir="rtl" align="right" width="2500">מוטת כנפיים</td>
-<td dir="rtl" align="right" width="3000"><span dir="ltr">36.08&nbsp;ft&nbsp;[11.00&nbsp;m]</span></td>
-<td dir="rtl" align="right" width="4500"><span dir="ltr">39.3&nbsp;ft&nbsp;[11.98&nbsp;m]</span></td>
+<td dir="rtl" align="right" width="3000"><span dir="rtl"><span dir="ltr">36.08&nbsp;ft</span>&nbsp;<span dir="ltr">[11.00&nbsp;m]</span></span></td>
+<td dir="rtl" align="right" width="4500"><span dir="rtl"><span dir="ltr">39.3&nbsp;ft</span>&nbsp;<span dir="ltr">[11.98&nbsp;m]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">אורך</td>
-<td dir="rtl" align="right"><span dir="ltr">27.17&nbsp;ft&nbsp;[8.28&nbsp;m]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">28.0&nbsp;ft&nbsp;[8.53&nbsp;m]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">27.17&nbsp;ft</span>&nbsp;<span dir="ltr">[8.28&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">28.0&nbsp;ft</span>&nbsp;<span dir="ltr">[8.53&nbsp;m]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">שטח כנף</td>
-<td dir="rtl" align="right"><span dir="ltr">174.0 ft² [16.17 m²]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">170.5 ft² [15.84 m²]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">174.0 ft²</span> <span dir="ltr">[16.17 m²]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">170.5 ft²</span> <span dir="ltr">[15.84 m²]</span></span></td>
 </tr>
 </tbody>
 </table>
@@ -166,27 +166,27 @@
 <tbody>
 <tr>
 <td dir="rtl" align="right" width="2500">משקל המראה מרבי</td>
-<td dir="rtl" align="right" width="3000"><span dir="ltr">2,550&nbsp;lb&nbsp;[1,157&nbsp;kg]</span></td>
-<td dir="rtl" align="right" width="4500"><span dir="ltr">2,899&nbsp;lb&nbsp;[1,315&nbsp;kg]</span></td>
+<td dir="rtl" align="right" width="3000"><span dir="rtl"><span dir="ltr">2,550&nbsp;lb</span>&nbsp;<span dir="ltr">[1,157&nbsp;kg]</span></span></td>
+<td dir="rtl" align="right" width="4500"><span dir="rtl"><span dir="ltr">2,899&nbsp;lb</span>&nbsp;<span dir="ltr">[1,315&nbsp;kg]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">דוגמת משקל ריק</td>
-<td dir="rtl" align="right"><span dir="ltr">1,663&nbsp;lb&nbsp;[754&nbsp;kg]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">2,090&nbsp;lb&nbsp;[948&nbsp;kg]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">1,663&nbsp;lb</span>&nbsp;<span dir="ltr">[754&nbsp;kg]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">2,090&nbsp;lb</span>&nbsp;<span dir="ltr">[948&nbsp;kg]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">זמין להמראה: מרבי פחות ריק</td>
-<td dir="rtl" align="right"><span dir="ltr">887&nbsp;lb&nbsp;[402&nbsp;kg]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">809&nbsp;lb&nbsp;[367&nbsp;kg]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">887&nbsp;lb</span>&nbsp;<span dir="ltr">[402&nbsp;kg]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">809&nbsp;lb</span>&nbsp;<span dir="ltr">[367&nbsp;kg]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">משקל רמפה מרבי</td>
-<td dir="rtl" align="right"><span dir="ltr">2,558&nbsp;lb&nbsp;[1,160&nbsp;kg]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">2,558&nbsp;lb</span>&nbsp;<span dir="ltr">[1,160&nbsp;kg]</span></span></td>
 <td dir="rtl" align="right">לא פורסם ערך רמפה נפרד</td>
 </tr>
 <tr>
 <td dir="rtl" align="right">מטען מועיל מרבי לפי משקל רמפה</td>
-<td dir="rtl" align="right"><span dir="ltr">895&nbsp;lb&nbsp;[406&nbsp;kg]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">895&nbsp;lb</span>&nbsp;<span dir="ltr">[406&nbsp;kg]</span></span></td>
 <td dir="rtl" align="right">לא הוגדר בנפרד</td>
 </tr>
 <tr>
@@ -270,8 +270,8 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">נפח מנוע נקוב</td>
-<td dir="rtl" align="right"><span dir="ltr">360&nbsp;in³&nbsp;[5.90&nbsp;L]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">541.5&nbsp;in³&nbsp;[8.87&nbsp;L]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">360&nbsp;in³</span>&nbsp;<span dir="ltr">[5.90&nbsp;L]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">541.5&nbsp;in³</span>&nbsp;<span dir="ltr">[8.87&nbsp;L]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">הספק נקוב</td>
@@ -280,7 +280,7 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">מדחף</td>
-<td dir="rtl" align="right"><span dir="ltr">McCauley</span>, שני להבים, אלומיניום, פסיעה קבועה; קוטר <span dir="ltr">6.33&nbsp;ft&nbsp;[1.93&nbsp;m]</span></td>
+<td dir="rtl" align="right"><span dir="ltr">McCauley</span>, שני להבים, אלומיניום, פסיעה קבועה; קוטר <span dir="rtl"><span dir="ltr">6.33&nbsp;ft</span>&nbsp;<span dir="ltr">[1.93&nbsp;m]</span></span></td>
 <td dir="rtl" align="right">מניפת חמישה להבים, פסיעה קבועה, בתוך תעלה</td>
 </tr>
 <tr>
@@ -312,18 +312,18 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">קיבולת כוללת / נקובה</td>
-<td dir="rtl" align="right"><span dir="ltr">56&nbsp;US&nbsp;gal&nbsp;[212.0&nbsp;L]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">68&nbsp;US&nbsp;gal&nbsp;[257.4&nbsp;L]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">56&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[212.0&nbsp;L]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">68&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[257.4&nbsp;L]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">קיבולת שמישה לערכה</td>
-<td dir="rtl" align="right"><span dir="ltr">53&nbsp;US&nbsp;gal&nbsp;[200.6&nbsp;L]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">66&nbsp;US&nbsp;gal&nbsp;[249.8&nbsp;L]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">53&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[200.6&nbsp;L]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">66&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[249.8&nbsp;L]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">מיכלים</td>
-<td dir="rtl" align="right">שני מיכלים בכנפיים; <span dir="ltr">28&nbsp;US&nbsp;gal&nbsp;[106.0&nbsp;L]</span> לכל צד</td>
-<td dir="rtl" align="right">שני מיכלי שפת התקפה; נפח נקוב <span dir="ltr">34&nbsp;US&nbsp;gal&nbsp;[128.7&nbsp;L]</span> לכל צד</td>
+<td dir="rtl" align="right">שני מיכלים בכנפיים; <span dir="rtl"><span dir="ltr">28&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[106.0&nbsp;L]</span></span> לכל צד</td>
+<td dir="rtl" align="right">שני מיכלי שפת התקפה; נפח נקוב <span dir="rtl"><span dir="ltr">34&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[128.7&nbsp;L]</span></span> לכל צד</td>
 </tr>
 <tr>
 <td dir="rtl" align="right">בורר מיכלים בסימולטור</td>
@@ -411,38 +411,38 @@
 <tbody>
 <tr>
 <td dir="rtl" align="right" width="2500">הזדקרות בנחיתה, <span dir="ltr">Vs0</span></td>
-<td dir="rtl" align="right" width="3000"><span dir="ltr">40&nbsp;KIAS&nbsp;[74&nbsp;kph]</span>, מדפים <span dir="ltr">30°</span></td>
-<td dir="rtl" align="right" width="4500"><span dir="ltr">38&nbsp;KIAS&nbsp;[70&nbsp;kph]</span>, מדפים מלאים</td>
+<td dir="rtl" align="right" width="3000"><span dir="rtl"><span dir="ltr">40&nbsp;KIAS</span>&nbsp;<span dir="ltr">[74&nbsp;kph]</span></span>, מדפים <span dir="ltr">30°</span></td>
+<td dir="rtl" align="right" width="4500"><span dir="rtl"><span dir="ltr">38&nbsp;KIAS</span>&nbsp;<span dir="ltr">[70&nbsp;kph]</span></span>, מדפים מלאים</td>
 </tr>
 <tr>
 <td dir="rtl" align="right">הזדקרות נקייה, <span dir="ltr">Vs1</span></td>
-<td dir="rtl" align="right"><span dir="ltr">48&nbsp;KIAS&nbsp;[89&nbsp;kph]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">43&nbsp;KIAS&nbsp;[80&nbsp;kph]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">48&nbsp;KIAS</span>&nbsp;<span dir="ltr">[89&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">43&nbsp;KIAS</span>&nbsp;<span dir="ltr">[80&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">רוטציה, <span dir="ltr">Vr</span></td>
-<td dir="rtl" align="right"><span dir="ltr">55&nbsp;KIAS&nbsp;[102&nbsp;kph]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">55&nbsp;KIAS&nbsp;[102&nbsp;kph]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">55&nbsp;KIAS</span>&nbsp;<span dir="ltr">[102&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">55&nbsp;KIAS</span>&nbsp;<span dir="ltr">[102&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">זווית טיפוס מיטבית, <span dir="ltr">Vx</span></td>
-<td dir="rtl" align="right"><span dir="ltr">62&nbsp;KIAS&nbsp;[115&nbsp;kph]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">58&nbsp;KIAS&nbsp;[107&nbsp;kph]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">62&nbsp;KIAS</span>&nbsp;<span dir="ltr">[115&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">58&nbsp;KIAS</span>&nbsp;<span dir="ltr">[107&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">קצב טיפוס מיטבי, <span dir="ltr">Vy</span></td>
-<td dir="rtl" align="right"><span dir="ltr">74&nbsp;KIAS&nbsp;[137&nbsp;kph]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">65&nbsp;KIAS&nbsp;[120&nbsp;kph]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">74&nbsp;KIAS</span>&nbsp;<span dir="ltr">[137&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">65&nbsp;KIAS</span>&nbsp;<span dir="ltr">[120&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">גלישה מיטבית, <span dir="ltr">Vbg</span></td>
-<td dir="rtl" align="right"><span dir="ltr">68&nbsp;KIAS&nbsp;[126&nbsp;kph]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">70&nbsp;KIAS&nbsp;[130&nbsp;kph]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">68&nbsp;KIAS</span>&nbsp;<span dir="ltr">[126&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">70&nbsp;KIAS</span>&nbsp;<span dir="ltr">[130&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">גישה סופית, <span dir="ltr">Vref</span></td>
-<td dir="rtl" align="right"><span dir="ltr">60–70&nbsp;KIAS&nbsp;[111–130&nbsp;kph]</span>, לפי התצורה</td>
-<td dir="rtl" align="right"><span dir="ltr">52&nbsp;KIAS&nbsp;[96&nbsp;kph]</span>, מדפים מלאים</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">60–70&nbsp;KIAS</span>&nbsp;<span dir="ltr">[111–130&nbsp;kph]</span></span>, לפי התצורה</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">52&nbsp;KIAS</span>&nbsp;<span dir="ltr">[96&nbsp;kph]</span></span>, מדפים מלאים</td>
 </tr>
 </tbody>
 </table>
@@ -460,28 +460,28 @@
 <tbody>
 <tr>
 <td dir="rtl" align="right" width="2500"><span dir="ltr">Vfe</span> — מדפים <span dir="ltr">10°</span></td>
-<td dir="rtl" align="right" width="3000"><span dir="ltr">110&nbsp;KIAS&nbsp;[204&nbsp;kph]</span></td>
-<td dir="rtl" align="right" width="4500"><span dir="ltr">110&nbsp;KIAS&nbsp;[204&nbsp;kph]</span></td>
+<td dir="rtl" align="right" width="3000"><span dir="rtl"><span dir="ltr">110&nbsp;KIAS</span>&nbsp;<span dir="ltr">[204&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right" width="4500"><span dir="rtl"><span dir="ltr">110&nbsp;KIAS</span>&nbsp;<span dir="ltr">[204&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right"><span dir="ltr">Vfe</span> — מעבר ל־<span dir="ltr">10°</span></td>
-<td dir="rtl" align="right">מדפים <span dir="ltr">20°–30°: 85&nbsp;KIAS&nbsp;[157&nbsp;kph]</span></td>
-<td dir="rtl" align="right">מדפים <span dir="ltr">20°–50°: 90&nbsp;KIAS&nbsp;[167&nbsp;kph]</span></td>
+<td dir="rtl" align="right">מדפים <span dir="ltr">20°–30°: </span><span dir="rtl"><span dir="ltr">85&nbsp;KIAS</span>&nbsp;<span dir="ltr">[157&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right">מדפים <span dir="ltr">20°–50°: </span><span dir="rtl"><span dir="ltr">90&nbsp;KIAS</span>&nbsp;<span dir="ltr">[167&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">שיוט מבני מרבי, <span dir="ltr">Vno</span></td>
-<td dir="rtl" align="right"><span dir="ltr">129&nbsp;KIAS&nbsp;[239&nbsp;kph]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">110&nbsp;KIAS&nbsp;[204&nbsp;kph]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">129&nbsp;KIAS</span>&nbsp;<span dir="ltr">[239&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">110&nbsp;KIAS</span>&nbsp;<span dir="ltr">[204&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">אין לעבור, <span dir="ltr">Vne</span></td>
-<td dir="rtl" align="right"><span dir="ltr">163&nbsp;KIAS&nbsp;[302&nbsp;kph]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">140&nbsp;KIAS&nbsp;[259&nbsp;kph]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">163&nbsp;KIAS</span>&nbsp;<span dir="ltr">[302&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">140&nbsp;KIAS</span>&nbsp;<span dir="ltr">[259&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">מהירות תמרון, <span dir="ltr">Va</span></td>
-<td dir="rtl" align="right"><span dir="ltr">105&nbsp;KIAS&nbsp;[194&nbsp;kph]</span>, במשקל <span dir="ltr">2,550&nbsp;lb&nbsp;[1,157&nbsp;kg]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">113&nbsp;KIAS&nbsp;[209&nbsp;kph]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">105&nbsp;KIAS</span>&nbsp;<span dir="ltr">[194&nbsp;kph]</span></span>, במשקל <span dir="rtl"><span dir="ltr">2,550&nbsp;lb</span>&nbsp;<span dir="ltr">[1,157&nbsp;kg]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">113&nbsp;KIAS</span>&nbsp;<span dir="ltr">[209&nbsp;kph]</span></span></td>
 </tr>
 </tbody>
 </table>
@@ -502,7 +502,7 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">תמרונים וסחרורים</td>
-<td dir="rtl" align="right">הזדקרויות רגילות מותרות ב־<span dir="ltr">Normal</span> וב־<span dir="ltr">Utility</span>, בהתאם למגבלות המשקל ומרכז הכובד. סחרור מכוון מותר רק ב־<span dir="ltr">Utility</span>: עד <span dir="ltr">2,200&nbsp;lb&nbsp;[998&nbsp;kg]</span>, מושבים אחוריים פנויים וללא כבודה.</td>
+<td dir="rtl" align="right">הזדקרויות רגילות מותרות ב־<span dir="ltr">Normal</span> וב־<span dir="ltr">Utility</span>, בהתאם למגבלות המשקל ומרכז הכובד. סחרור מכוון מותר רק ב־<span dir="ltr">Utility</span>: עד <span dir="rtl"><span dir="ltr">2,200&nbsp;lb</span>&nbsp;<span dir="ltr">[998&nbsp;kg]</span></span>, מושבים אחוריים פנויים וללא כבודה.</td>
 <td dir="rtl" align="right">תמרונים אירובטיים, כולל סחרורים, אינם מאושרים</td>
 </tr>
 </tbody>
@@ -519,23 +519,23 @@
 <tbody>
 <tr>
 <td dir="rtl" align="right" width="2500">תקרת שירות</td>
-<td dir="rtl" align="right" width="3000"><span dir="ltr">14,000&nbsp;ft&nbsp;[4,267&nbsp;m]</span></td>
-<td dir="rtl" align="right" width="4500"><span dir="ltr">14,000&nbsp;ft&nbsp;[4,267&nbsp;m]</span></td>
+<td dir="rtl" align="right" width="3000"><span dir="rtl"><span dir="ltr">14,000&nbsp;ft</span>&nbsp;<span dir="ltr">[4,267&nbsp;m]</span></span></td>
+<td dir="rtl" align="right" width="4500"><span dir="rtl"><span dir="ltr">14,000&nbsp;ft</span>&nbsp;<span dir="ltr">[4,267&nbsp;m]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">טיפוס מרבי בגובה פני הים</td>
-<td dir="rtl" align="right"><span dir="ltr">730&nbsp;fpm&nbsp;[223&nbsp;m/min]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">810&nbsp;fpm&nbsp;[247&nbsp;m/min]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">730&nbsp;fpm</span>&nbsp;<span dir="ltr">[223&nbsp;m/min]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">810&nbsp;fpm</span>&nbsp;<span dir="ltr">[247&nbsp;m/min]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">מהירות מרבית בטיסה אופקית</td>
-<td dir="rtl" align="right"><span dir="ltr">126&nbsp;kt&nbsp;[233&nbsp;kph]</span>, בגובה פני הים</td>
-<td dir="rtl" align="right"><span dir="ltr">115&nbsp;kt&nbsp;[213&nbsp;kph]</span>, בגובה פני הים</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">126&nbsp;kt</span>&nbsp;<span dir="ltr">[233&nbsp;kph]</span></span>, בגובה פני הים</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">115&nbsp;kt</span>&nbsp;<span dir="ltr">[213&nbsp;kph]</span></span>, בגובה פני הים</td>
 </tr>
 <tr>
 <td dir="rtl" align="right">דוגמת שיוט</td>
-<td dir="rtl" align="right"><span dir="ltr">124&nbsp;KTAS&nbsp;[230&nbsp;kph]</span>, כוח <span dir="ltr">75%</span>, גובה <span dir="ltr">8,500&nbsp;ft&nbsp;[2,591&nbsp;m]</span></td>
-<td dir="rtl" align="right">כ־<span dir="ltr">100&nbsp;kt&nbsp;[185&nbsp;kph]</span> לשיוט חסכוני מתון; אפשר לטוס מהר יותר לפי התנאים</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">124&nbsp;KTAS</span>&nbsp;<span dir="ltr">[230&nbsp;kph]</span></span>, כוח <span dir="ltr">75%</span>, גובה <span dir="rtl"><span dir="ltr">8,500&nbsp;ft</span>&nbsp;<span dir="ltr">[2,591&nbsp;m]</span></span></td>
+<td dir="rtl" align="right">כ־<span dir="rtl"><span dir="ltr">100&nbsp;kt</span>&nbsp;<span dir="ltr">[185&nbsp;kph]</span></span> לשיוט חסכוני מתון; אפשר לטוס מהר יותר לפי התנאים</td>
 </tr>
 </tbody>
 </table>
@@ -555,8 +555,8 @@
 <tbody>
 <tr>
 <td dir="rtl" align="right" width="2500">מהירות סיור לדוגמה</td>
-<td dir="rtl" align="right" width="3000">כ־<span dir="ltr">90&nbsp;KIAS&nbsp;[167&nbsp;kph]</span></td>
-<td dir="rtl" align="right" width="4500">כ־<span dir="ltr">70–75&nbsp;KIAS&nbsp;[130–139&nbsp;kph]</span></td>
+<td dir="rtl" align="right" width="3000">כ־<span dir="rtl"><span dir="ltr">90&nbsp;KIAS</span>&nbsp;<span dir="ltr">[167&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right" width="4500">כ־<span dir="rtl"><span dir="ltr">70–75&nbsp;KIAS</span>&nbsp;<span dir="ltr">[130–139&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">כוח בדוגמה</td>
@@ -565,13 +565,13 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">צריכה משוערת</td>
-<td dir="rtl" align="right"><span dir="ltr">8.5–10.0&nbsp;US&nbsp;gal/h&nbsp;[32.2–37.9&nbsp;L/h]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">7.0–8.0&nbsp;US&nbsp;gal/h&nbsp;[26.5–30.3&nbsp;L/h]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">8.5–10.0&nbsp;US&nbsp;gal/h</span>&nbsp;<span dir="ltr">[32.2–37.9&nbsp;L/h]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">7.0–8.0&nbsp;US&nbsp;gal/h</span>&nbsp;<span dir="ltr">[26.5–30.3&nbsp;L/h]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">דלק שמיש לחישוב</td>
-<td dir="rtl" align="right"><span dir="ltr">53&nbsp;US&nbsp;gal&nbsp;[200.6&nbsp;L]</span></td>
-<td dir="rtl" align="right"><span dir="ltr">66&nbsp;US&nbsp;gal&nbsp;[249.8&nbsp;L]</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">53&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[200.6&nbsp;L]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">66&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[249.8&nbsp;L]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">רזרבת זמן</td>
@@ -649,8 +649,8 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">משקל כבודה</td>
-<td dir="rtl" align="right">עד <span dir="ltr">120&nbsp;lb&nbsp;[54&nbsp;kg]</span> בשני האזורים יחד; באזור האחורי עד <span dir="ltr">50&nbsp;lb&nbsp;[23&nbsp;kg]</span>, בתנאי ההעמסה המתאימים</td>
-<td dir="rtl" align="right"><span dir="ltr">66&nbsp;lb&nbsp;[30&nbsp;kg]</span></td>
+<td dir="rtl" align="right">עד <span dir="rtl"><span dir="ltr">120&nbsp;lb</span>&nbsp;<span dir="ltr">[54&nbsp;kg]</span></span> בשני האזורים יחד; באזור האחורי עד <span dir="rtl"><span dir="ltr">50&nbsp;lb</span>&nbsp;<span dir="ltr">[23&nbsp;kg]</span></span>, בתנאי ההעמסה המתאימים</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">66&nbsp;lb</span>&nbsp;<span dir="ltr">[30&nbsp;kg]</span></span></td>
 </tr>
 </tbody>
 </table>
@@ -704,7 +704,7 @@
 <li dir="rtl">מצבר — <span dir="ltr">ON</span>.</li>
 <li dir="rtl">משאבת דלק עזר — הפעל למשך <span dir="ltr">3–5</span> שניות.</li>
 <li dir="rtl">מצבר — <span dir="ltr">OFF</span>. מתח חיצוני נשאר מחובר.</li>
-<li dir="rtl">מצערת — הזז קדימה כ־<span dir="ltr">0.25 inch [6.35 mm]</span>.</li>
+<li dir="rtl">מצערת — הזז קדימה כ־<span dir="rtl"><span dir="ltr">0.25 inch</span> <span dir="ltr">[6.35 mm]</span></span>.</li>
 <li dir="rtl">אורות נצנוץ — <span dir="ltr">ON</span>.</li>
 <li dir="rtl">דלת שמאל — פתח כדי לבדוק שאזור המניפה פנוי.</li>
 <li dir="rtl">אזור המניפה — הכרז שהוא פנוי לאחר הבדיקה.</li>
@@ -724,7 +724,7 @@
 <li dir="rtl">מזג אוויר בשדה — קבל מידע עדכני, כולל <span dir="ltr">ATIS</span> אם זמין.</li>
 <li dir="rtl">מד גובה — כוון ל־<span dir="ltr">QNH</span> המקומי.</li>
 <li dir="rtl">חימום פיטו — <span dir="ltr">ON</span> בתנאי טיסה קרים.</li>
-<li dir="rtl">שמן מנוע — חמם בהדרגה ובדוק טמפרטורה בתחום <span dir="ltr">135–235 °F [57–113 °C]</span>.</li>
+<li dir="rtl">שמן מנוע — חמם בהדרגה ובדוק טמפרטורה בתחום <span dir="rtl"><span dir="ltr">135–235 °F</span> <span dir="ltr">[57–113 °C]</span></span>.</li>
 <li dir="rtl">מצערת — סרק.</li>
 <li dir="rtl">טרנספונדר — כוון קוד והעבר ל־<span dir="ltr">ALT</span> בהיערכות להסעה.</li>
 <li dir="rtl"><strong>עם בקרה — קבל מרשה הסעה וקרא חזרה את ההוראות.</strong></li>
@@ -762,7 +762,7 @@
 <li dir="rtl">מדפים — בדוק מעבר למצב נחיתה וחזרה ל־<span dir="ltr">UP</span>.</li>
 <li dir="rtl">קיזוז גובה — נייטרלי.</li>
 <li dir="rtl">קיזוז מאזנות — ודא <span dir="ltr">0.3°</span> כפי שמוגדר בטעינת המטוס.</li>
-<li dir="rtl">תערובת — <span dir="ltr">FULL RICH</span>. בהמראה משדה שגובהו מעל <span dir="ltr">3,000&nbsp;ft&nbsp;[914&nbsp;m]</span>, דלל מעט.</li>
+<li dir="rtl">תערובת — <span dir="ltr">FULL RICH</span>. בהמראה משדה שגובהו מעל <span dir="rtl"><span dir="ltr">3,000&nbsp;ft</span>&nbsp;<span dir="ltr">[914&nbsp;m]</span></span>, דלל מעט.</li>
 <li dir="rtl">מצערת — כוון ל־<span dir="ltr">1,700 RPM</span> לבדיקת מגנטו.</li>
 <li dir="rtl">מגנטו — בדוק כל צד בנפרד וחזור ל־<span dir="ltr">BOTH</span> בין הבדיקות ובסיומן.</li>
 <li dir="rtl">נפילת סל״ד — עד <span dir="ltr">150 RPM</span> בכל צד.</li>
@@ -782,9 +782,9 @@
 <li dir="rtl">סל״ד בהמראה — ודא לפחות <span dir="ltr">2,300 RPM</span>.</li>
 <li dir="rtl">חיוויי מנוע — נטר.</li>
 <li dir="rtl">כיוון — שמור בדוושות.</li>
-<li dir="rtl">הרמת אף — <span dir="ltr">55&nbsp;KIAS&nbsp;[102&nbsp;kph]</span>.</li>
-<li dir="rtl">מדפים — <span dir="ltr">UP</span> בגובה <span dir="ltr">300&nbsp;ft&nbsp;AGL&nbsp;[91&nbsp;m]</span>.</li>
-<li dir="rtl">טיפוס ראשוני — <span dir="ltr">Vy</span> הוא <span dir="ltr">65&nbsp;KIAS&nbsp;[120&nbsp;kph]</span>. לטיפוס רגיל אפשר גם <span dir="ltr">70–80&nbsp;KIAS&nbsp;[130–148&nbsp;kph]</span>.</li>
+<li dir="rtl">הרמת אף — <span dir="rtl"><span dir="ltr">55&nbsp;KIAS</span>&nbsp;<span dir="ltr">[102&nbsp;kph]</span></span>.</li>
+<li dir="rtl">מדפים — <span dir="ltr">UP</span> בגובה <span dir="rtl"><span dir="ltr">300&nbsp;ft&nbsp;AGL</span>&nbsp;<span dir="ltr">[91&nbsp;m]</span></span>.</li>
+<li dir="rtl">טיפוס ראשוני — <span dir="ltr">Vy</span> הוא <span dir="rtl"><span dir="ltr">65&nbsp;KIAS</span>&nbsp;<span dir="ltr">[120&nbsp;kph]</span></span>. לטיפוס רגיל אפשר גם <span dir="rtl"><span dir="ltr">70–80&nbsp;KIAS</span>&nbsp;<span dir="ltr">[130–148&nbsp;kph]</span></span>.</li>
 <li dir="rtl"><strong>עם בקרה — החלף תדר וצור קשר עם הבקר הבא לפי ההוראות.</strong></li>
 <li dir="rtl"><strong>ללא בקרה — הכרז יציאה מההקפה וכוונות ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> לפי הצורך.</strong></li>
 </ol>
@@ -811,19 +811,19 @@
 <li dir="rtl">טייס אוטומטי — <span dir="ltr">OFF</span>.</li>
 <li dir="rtl">פנס נחיתה — <span dir="ltr">ON</span>.</li>
 <li dir="rtl">בורר מיכלים — <span dir="ltr">BOTH</span>.</li>
-<li dir="rtl">מדפים לגישה ראשונית — <span dir="ltr">10°</span> מתחת ל־<span dir="ltr">110&nbsp;KIAS&nbsp;[204&nbsp;kph]</span>, או <span dir="ltr">20°</span> מתחת ל־<span dir="ltr">90&nbsp;KIAS&nbsp;[167&nbsp;kph]</span>.</li>
+<li dir="rtl">מדפים לגישה ראשונית — <span dir="ltr">10°</span> מתחת ל־<span dir="rtl"><span dir="ltr">110&nbsp;KIAS</span>&nbsp;<span dir="ltr">[204&nbsp;kph]</span></span>, או <span dir="ltr">20°</span> מתחת ל־<span dir="rtl"><span dir="ltr">90&nbsp;KIAS</span>&nbsp;<span dir="ltr">[167&nbsp;kph]</span></span>.</li>
 </ol>
 
 ## בד״ח נחיתה
 
-<p dir="rtl">עם מדפים מלאים, <span dir="ltr">Vref</span> הוא <span dir="ltr">52&nbsp;KIAS&nbsp;[96&nbsp;kph]</span>. טווח הסופית ב־<span dir="ltr">EFB</span> הוא <span dir="ltr">50–60&nbsp;KIAS&nbsp;[93–111&nbsp;kph]</span> בתצורה זו.</p>
+<p dir="rtl">עם מדפים מלאים, <span dir="ltr">Vref</span> הוא <span dir="rtl"><span dir="ltr">52&nbsp;KIAS</span>&nbsp;<span dir="ltr">[96&nbsp;kph]</span></span>. טווח הסופית ב־<span dir="ltr">EFB</span> הוא <span dir="rtl"><span dir="ltr">50–60&nbsp;KIAS</span>&nbsp;<span dir="ltr">[93–111&nbsp;kph]</span></span> בתצורה זו.</p>
 
 <ol dir="rtl" type="1">
-<li dir="rtl">מדפים לנחיתה — בחר <span dir="ltr">30°–50°</span> במהירות עד <span dir="ltr">90&nbsp;KIAS&nbsp;[167&nbsp;kph]</span>.</li>
+<li dir="rtl">מדפים לנחיתה — בחר <span dir="ltr">30°–50°</span> במהירות עד <span dir="rtl"><span dir="ltr">90&nbsp;KIAS</span>&nbsp;<span dir="ltr">[167&nbsp;kph]</span></span>.</li>
 <li dir="rtl">ברוח חזקה — בחר פחות מדפים בהתאם לתנאים ולאורך המסלול.</li>
 <li dir="rtl">למסלול קצר — מדפים מלאים כשמתאים לתנאי הרוח.</li>
-<li dir="rtl">מהירות בסופית — כוון ל־<span dir="ltr">50–52&nbsp;KIAS&nbsp;[93–96&nbsp;kph]</span> במדפים מלאים.</li>
-<li dir="rtl">קצב הנמכה — כוון לכ־<span dir="ltr">300–400&nbsp;fpm&nbsp;[91–122&nbsp;m/min]</span> בגישה מיוצבת.</li>
+<li dir="rtl">מהירות בסופית — כוון ל־<span dir="rtl"><span dir="ltr">50–52&nbsp;KIAS</span>&nbsp;<span dir="ltr">[93–96&nbsp;kph]</span></span> במדפים מלאים.</li>
+<li dir="rtl">קצב הנמכה — כוון לכ־<span dir="rtl"><span dir="ltr">300–400&nbsp;fpm</span>&nbsp;<span dir="ltr">[91–122&nbsp;m/min]</span></span> בגישה מיוצבת.</li>
 <li dir="rtl">מצערת — התאם לשמירת נתיב גלישה ומהירות.</li>
 <li dir="rtl"><strong>עם בקרה — ודא מרשה נחיתה.</strong></li>
 <li dir="rtl"><strong>ללא בקרה — הכרז סופית וכוונות נחיתה ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong>.</strong></li>
