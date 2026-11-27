@@ -78,18 +78,18 @@
 </tr>
 <tr>
 <td dir="rtl" align="right">מוטת כנפיים</td>
-<td dir="rtl" align="right"><span dir="ltr">36 ft </span><span dir="rtl"><span dir="ltr">1&nbsp;in</span>&nbsp;<span dir="ltr">[11.00&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">36&nbsp;ft&nbsp;1&nbsp;in</span>&nbsp;<span dir="ltr">[11.00&nbsp;m]</span></span></td>
 <td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">53&nbsp;ft</span>&nbsp;<span dir="ltr">[16.15&nbsp;m]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">אורך</td>
-<td dir="rtl" align="right"><span dir="ltr">27 ft </span><span dir="rtl"><span dir="ltr">2&nbsp;in</span>&nbsp;<span dir="ltr">[8.28&nbsp;m]</span></span></td>
-<td dir="rtl" align="right"><span dir="ltr">45 ft </span><span dir="rtl"><span dir="ltr">8.5&nbsp;in</span>&nbsp;<span dir="ltr">[13.93&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">27&nbsp;ft&nbsp;2&nbsp;in</span>&nbsp;<span dir="ltr">[8.28&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">45&nbsp;ft&nbsp;8.5&nbsp;in</span>&nbsp;<span dir="ltr">[13.93&nbsp;m]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">גובה</td>
-<td dir="rtl" align="right"><span dir="ltr">8 ft </span><span dir="rtl"><span dir="ltr">11&nbsp;in</span>&nbsp;<span dir="ltr">[2.72&nbsp;m]</span></span></td>
-<td dir="rtl" align="right"><span dir="ltr">14 ft </span><span dir="rtl"><span dir="ltr">2&nbsp;in</span>&nbsp;<span dir="ltr">[4.32&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">8&nbsp;ft&nbsp;11&nbsp;in</span>&nbsp;<span dir="ltr">[2.72&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">14&nbsp;ft&nbsp;2&nbsp;in</span>&nbsp;<span dir="ltr">[4.32&nbsp;m]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">שטח כנף</td>
