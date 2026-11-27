@@ -50,11 +50,12 @@ All guides are for Microsoft Flight Simulator 2024. Use the guide for the aircra
 
 | <span dir="rtl" lang="he">מטוס</span><br>Aircraft | <span dir="rtl" lang="he">מודול סימולטור</span><br>Aircraft module | <span dir="rtl" lang="he">ערכת מעבר</span><br>Starter kit |
 | --- | --- | --- |
-| AeroElvira Optica OA-7 | Got Friends / Microsoft AeroElvira Optica | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](aeroelvira-optica/aeroelvira-optica-starter-kit.md) |
-| Aeroprakt A-32 Vixxen Explorer | Got Friends Aeroprakt A-32 Vixxen | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](aeroprakt-a32/aeroprakt-a32-starter-kit.md) |
-| Beechcraft T-34B Mentor | Carenado T-34B Mentor | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](beechcraft-t34b-mentor/beechcraft-t34b-mentor-starter-kit.md) |
-| de Havilland DH.82A Tiger Moth | Ant’s Airplanes Tiger Moth DH.82A | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](dh82-tiger-moth/dh82-tiger-moth-starter-kit.md) |
-| Diamond DA42 VI Twin Star — Austro AE300 engines | COWS DA42 VI | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](diamond-da42-vi/diamond-da42-vi-starter-kit.md) |
+| AeroElvira Optica OA-7 | Got Friends / Microsoft AeroElvira Optica | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/aeroelvira-optica/) |
+| Aeroprakt A-32 Vixxen Explorer | Got Friends Aeroprakt A-32 Vixxen | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/aeroprakt-a32/) |
+| Beechcraft T-34B Mentor | Carenado T-34B Mentor | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/beechcraft-t34b-mentor/) |
+| Britten-Norman Trislander Mk III-1 | BlackBox Simulation Trislander Mk III-1 | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/britten-norman-trislander/) |
+| de Havilland DH.82A Tiger Moth | Ant’s Airplanes Tiger Moth DH.82A | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/dh82-tiger-moth/) |
+| Diamond DA42 VI Twin Star — Austro AE300 engines | COWS DA42 VI | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/diamond-da42-vi/) |
 
 <div dir="rtl" lang="he">
 
@@ -62,7 +63,7 @@ All guides are for Microsoft Flight Simulator 2024. Use the guide for the aircra
 
 לכל מטוס יש תיקייה משלו ובה מדריך ראשי בפורמט <span dir="ltr">Markdown</span> והתמונות המוטמעות בו. אפשר לקרוא את המדריך עם התמונות ישירות ב־<span dir="ltr">GitHub</span>. בהורדה או בשיתוף, שמור את קובץ המדריך ואת תיקיית <code dir="ltr">assets</code> יחד כדי שהתמונות יוצגו.
 
-בעת פרסום ערכה חדשה, הוסף את המטוס לטבלה לפי הסדר האלפביתי של שם המטוס באנגלית. אתר הפרויקט מאוחסן בתיקיית <code dir="ltr">docs/</code> באמצעות <span dir="ltr">GitHub Pages</span>. הוסף גם כרטיס למטוס באתר, באותו סדר כמו בטבלה.
+בעת פרסום ערכה חדשה, הוסף לטבלה קישור לגרסת <span dir="ltr">HTML</span> של המדריך, לפי הסדר האלפביתי של שם המטוס באנגלית. אתר הפרויקט מאוחסן בתיקיית <code dir="ltr">docs/</code> באמצעות <span dir="ltr">GitHub Pages</span>. הוסף גם כרטיס למטוס באתר, באותו סדר כמו בטבלה.
 
 </div>
 
@@ -70,7 +71,7 @@ All guides are for Microsoft Flight Simulator 2024. Use the guide for the aircra
 
 Each aircraft has its own folder containing one main Markdown guide and its referenced images. Open a guide directly on GitHub to read it with its images. Keep the guide and its `assets` folder together when downloading or sharing them so inline images continue to work.
 
-Add newly published aircraft to the table in alphabetical order by aircraft name. The `docs/` folder holds the project website (GitHub Pages). Each newly published aircraft also needs a card there, in the same order as the table.
+Add newly published aircraft to the table in alphabetical order by aircraft name and link to their hosted HTML guides. The `docs/` folder holds the project website (GitHub Pages). Each newly published aircraft also needs a card there, in the same order as the table.
 
 ```text
 LICENSE
@@ -123,5 +124,5 @@ This is an independent community project and is not endorsed by or affiliated wi
 
 ---
 
-<p dir="rtl" lang="he"><sub>מילות מפתח: צ׳קליסט, בד״ח, סימולטור טיסה, מדריך מטוס בעברית, ססנה <span dir="ltr">172</span></sub></p>
-<p dir="ltr" lang="en"><sub>Keywords: MSFS 2024 checklist, Hebrew flight simulator guide, Cessna 172 transition, DA42 checklist, Tiger Moth checklist, T-34 Mentor, Aeroprakt A-32 Vixxen, AeroElvira Optica, VATSIM, VATIL</sub></p>
+<p dir="rtl" lang="he"><sub>מילות מפתח: צ׳קליסט ובד״ח ל־<span dir="ltr">MSFS 2024</span>, מדריך סימולטור טיסה בעברית, מעבר מססנה <span dir="ltr">172</span>, איירו־אלווירה אופטיקה, איירופראקט <span dir="ltr">A-32</span> ויקסן, ביצ׳קראפט <span dir="ltr">T-34B</span> מנטור, בריטן־נורמן טריסלנדר, דה־הווילנד טייגר מות׳, דיימונד <span dir="ltr">DA42</span>, <span dir="ltr">VATSIM</span>, <span dir="ltr">VATIL</span></sub></p>
+<p dir="ltr" lang="en"><sub>Keywords: MSFS 2024 checklist, Hebrew flight simulator guide, Cessna 172 transition, AeroElvira Optica, Aeroprakt A-32 Vixxen, Beechcraft T-34B Mentor, Britten-Norman Trislander, de Havilland Tiger Moth, Diamond DA42, VATSIM, VATIL</sub></p>

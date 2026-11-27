@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ערכות מעבר למטוסים ב-MSFS 2024 בעברית — בד״ח והשוואה לססנה 172 | Hebrew Aircraft Starter Kits</title>
-  <meta name="description" content="מדריכי מעבר ובד&quot;ח (צ'קליסטים) בעברית למטוסים ב-Microsoft Flight Simulator 2024, בהשוואה לססנה 172: DA42, טייגר מות', T-34B מנטור, A-32 ויקסן, אופטיקה. Hebrew aircraft starter kits and checklists for MSFS 2024 pilots moving beyond the Cessna 172.">
-  <meta name="keywords" content="MSFS 2024, צ'קליסט, בד&quot;ח, סימולטור טיסה, ססנה 172, VATSIM, VATIL, DA42 checklist, Tiger Moth checklist, T-34 Mentor, Aeroprakt A-32, AeroElvira Optica, Hebrew, flight simulator">
+  <meta name="description" content="מדריכי מעבר ובד&quot;ח (צ'קליסטים) בעברית למטוסים ב-Microsoft Flight Simulator 2024, בהשוואה לססנה 172: DA42, טייגר מות', טריסלנדר, T-34B מנטור, A-32 ויקסן, אופטיקה. Hebrew aircraft starter kits and checklists for MSFS 2024 pilots moving beyond the Cessna 172.">
+  <meta name="keywords" content="MSFS 2024, צ'קליסט, בד&quot;ח, סימולטור טיסה, ססנה 172, VATSIM, VATIL, DA42 checklist, Tiger Moth checklist, Britten-Norman Trislander, T-34 Mentor, Aeroprakt A-32, AeroElvira Optica, Hebrew, flight simulator">
   <link rel="canonical" href="https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/">
 
   <meta property="og:type" content="website">
@@ -64,10 +64,11 @@
     main { max-width: 1100px; margin: 0 auto; padding: 36px 20px; }
     h2 { font-size: 1.45rem; margin: 8px 0 18px; }
     .aircraft {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px;
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;
       margin-bottom: 40px;
     }
     .card {
+      flex: 0 0 calc((100% - 40px) / 3); min-width: 0;
       display: flex; flex-direction: column; background: var(--panel);
       border: 1px solid var(--border); border-radius: 10px; overflow: hidden;
       text-decoration: none; color: var(--text);
@@ -93,7 +94,9 @@
       padding: 20px 20px 40px; border-top: 1px solid var(--border);
       max-width: 1100px; margin: 0 auto;
     }
+    @media (width < 1040px) { .card { flex-basis: calc((100% - 20px) / 2); } }
     @media (max-width: 800px) { .about { grid-template-columns: 1fr; } }
+    @media (width < 700px) { .card { flex-basis: 100%; } }
   </style>
 </head>
 <body>
@@ -133,6 +136,14 @@
           <h3>ביצ׳קראפט <span dir="ltr">T-34B</span> מנטור</h3>
           <p class="en" dir="ltr">Beechcraft T-34B Mentor</p>
           <p class="module" dir="ltr">MSFS 2024 · Carenado T-34B Mentor</p>
+        </div>
+      </a>
+      <a class="card" href="manuals/britten-norman-trislander/">
+        <img src="images/britten-norman-trislander.jpg" alt="Britten-Norman Trislander Mk III-1 at Haifa in MSFS 2024" loading="lazy">
+        <div class="body">
+          <h3>בריטן־נורמן טריסלנדר <span dir="ltr">Mk III-1</span></h3>
+          <p class="en" dir="ltr">Britten-Norman Trislander Mk III-1</p>
+          <p class="module" dir="ltr">MSFS 2024 · BlackBox Simulation Trislander Mk III-1</p>
         </div>
       </a>
       <a class="card" href="manuals/dh82-tiger-moth/">
