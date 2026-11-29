@@ -428,13 +428,47 @@
 
 ## בד״ח שיוט
 
+<p dir="rtl">הגדרות כוח לכל מנוע בגובה צפיפות של <span dir="rtl"><span dir="ltr">2,000&nbsp;ft</span>&nbsp;<span dir="ltr">[610&nbsp;m]</span></span> ושל <span dir="rtl"><span dir="ltr">4,000&nbsp;ft</span>&nbsp;<span dir="ltr">[1,219&nbsp;m]</span></span> ביום תקני.</p>
+
+<table dir="rtl" width="100%">
+<thead>
+<tr>
+<th dir="rtl" align="right" width="25%">סוג השיוט</th>
+<th dir="rtl" align="right" width="30%">לחץ סעפת <span dir="ltr">(MAP)</span></th>
+<th dir="rtl" align="right" width="45%">סל״ד <span dir="ltr">(RPM)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="rtl" align="right" width="2500"><strong>חסכוני </strong><span dir="ltr"><strong>(59%)</strong></span></td>
+<td dir="rtl" align="right" width="3000"><span dir="ltr">21.5 inHg</span> ב־<span dir="ltr">2,000 ft</span><br><span dir="ltr">21 inHg</span> ב־<span dir="ltr">4,000 ft</span></td>
+<td dir="rtl" align="right" width="4500"><span dir="ltr">2,200 RPM</span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right"><strong>רגיל </strong><span dir="ltr"><strong>(67%)</strong></span></td>
+<td dir="rtl" align="right"><span dir="ltr">23.75 inHg</span> ב־<span dir="ltr">2,000 ft</span><br><span dir="ltr">23.25 inHg</span> ב־<span dir="ltr">4,000 ft</span></td>
+<td dir="rtl" align="right"><span dir="ltr">2,200 RPM</span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right"><strong>מהיר </strong><span dir="ltr"><strong>(75%)</strong></span></td>
+<td dir="rtl" align="right"><span dir="ltr">24 inHg</span> ב־<span dir="ltr">2,000 ft</span><br><span dir="ltr">23.25 inHg</span> ב־<span dir="ltr">4,000 ft</span></td>
+<td dir="rtl" align="right"><span dir="ltr">2,400 RPM</span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right"><strong>תקרת שיוט בסימולטור</strong></td>
+<td dir="rtl" align="right"><strong>עד </strong><span dir="ltr"><strong>24 inHg</strong></span><br>לפי השילוב שבטבלה</td>
+<td dir="rtl" align="right"><strong>עד </strong><span dir="ltr"><strong>2,400 RPM</strong></span></td>
+</tr>
+</tbody>
+</table>
+
 <ol dir="rtl" type="1">
-<li dir="rtl">התייצב וקזז. בחר לחץ סעפת וסל״ד לפי גובה הצפיפות והכוח המבוקש בטבלת השיוט. דוגמת השיוט של המודול היא <span dir="ltr">18 inHg</span> ו־<span dir="ltr">2,200 RPM</span>. בדוק מהירות, צריכה וטמפרטורות בפועל.</li>
-<li dir="rtl">תערובות — דלל כל מנוע בנפרד לאחר התייצבות בכוח שיוט. העשר מעט אם מופיעה פעולה לא חלקה.</li>
+<li dir="rtl">התייצב וקזז. כוון כוח לכל מנוע לפי סוג השיוט וגובה הצפיפות בטבלה.</li>
+<li dir="rtl">תערובות — בשיוט מהיר שמור תערובת עשירה. בשיוט רגיל או חסכוני דלל כל מנוע בנפרד לאחר התייצבות. העשר מעט אם מופיעה פעולה לא חלקה.</li>
 <li dir="rtl">דלק — נטר כמות ואיזון במיכלים הראשיים. המנוע האחורי נשען על אספקה מאוזנת במצב <span dir="ltr">BOTH</span>.</li>
 <li dir="rtl">אם יש דלק במיכלי הקצה ושני המיכלים הראשיים מתחת ל־<span dir="rtl"><span dir="ltr">30&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[114&nbsp;L]</span></span> כל אחד, העבר דלק באמצעות משאבת ההעברה בצד המתאים. נטר עלייה במיכל הראשי. כבה את המשאבה עם סיום ההעברה או כשהנורה של אותו צד מהבהבת.</li>
 <li dir="rtl">בחשד לקרח בקרבורטור — חימום מלא במנוע המושפע ובדוק התאוששות בכוח. כשהקרח פונה, התאם את החימום לתנאים.</li>
-<li dir="rtl">סריקה תקופתית — מנועים, חשמל, דלק, מזג אוויר ומיקום.</li>
+<li dir="rtl">סריקה תקופתית — מנועים, חשמל, דלק, מזג אוויר ומיקום. בדוק מהירות, צריכת דלק וטמפרטורות בפועל.</li>
 </ol>
 
 ## בד״ח הנמכה
