@@ -54,6 +54,7 @@ All guides are for Microsoft Flight Simulator 2024. Use the guide for the aircra
 | Aeroprakt A-32 Vixxen Explorer | Got Friends Aeroprakt A-32 Vixxen | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/aeroprakt-a32/) |
 | Beechcraft T-34B Mentor | Carenado T-34B Mentor | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/beechcraft-t34b-mentor/) |
 | Britten-Norman Trislander Mk III-1 | BlackBox Simulation Trislander Mk III-1 | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/britten-norman-trislander/) |
+| Cessna 152 | Microsoft Flight Simulator 2024 Standard Edition | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/cessna-152/) |
 | de Havilland DH.82A Tiger Moth | Ant’s Airplanes Tiger Moth DH.82A | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/dh82-tiger-moth/) |
 | Diamond DA42 VI Twin Star — Austro AE300 engines | COWS DA42 VI | [<span dir="rtl" lang="he">למדריך</span><br>Open guide](https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/diamond-da42-vi/) |
 
@@ -124,5 +125,5 @@ This is an independent community project and is not endorsed by or affiliated wi
 
 ---
 
-<p dir="rtl" lang="he"><sub>מילות מפתח: צ׳קליסט ובד״ח ל־<span dir="ltr">MSFS 2024</span>, מדריך סימולטור טיסה בעברית, מעבר מססנה <span dir="ltr">172</span>, איירו־אלווירה אופטיקה, איירופראקט <span dir="ltr">A-32</span> ויקסן, ביצ׳קראפט <span dir="ltr">T-34B</span> מנטור, בריטן־נורמן טריסלנדר, דה־הווילנד טייגר מות׳, דיימונד <span dir="ltr">DA42</span>, <span dir="ltr">VATSIM</span>, <span dir="ltr">VATIL</span></sub></p>
-<p dir="ltr" lang="en"><sub>Keywords: MSFS 2024 checklist, Hebrew flight simulator guide, Cessna 172 transition, AeroElvira Optica, Aeroprakt A-32 Vixxen, Beechcraft T-34B Mentor, Britten-Norman Trislander, de Havilland Tiger Moth, Diamond DA42, VATSIM, VATIL</sub></p>
+<p dir="rtl" lang="he"><sub>מילות מפתח: צ׳קליסט ובד״ח ל־<span dir="ltr">MSFS 2024</span>, מדריך סימולטור טיסה בעברית, מעבר מססנה <span dir="ltr">172</span>, איירו־אלווירה אופטיקה, איירופראקט <span dir="ltr">A-32</span> ויקסן, ביצ׳קראפט <span dir="ltr">T-34B</span> מנטור, בריטן־נורמן טריסלנדר, ססנה <span dir="ltr">152</span>, דה־הווילנד טייגר מות׳, דיימונד <span dir="ltr">DA42</span>, <span dir="ltr">VATSIM</span>, <span dir="ltr">VATIL</span></sub></p>
+<p dir="ltr" lang="en"><sub>Keywords: MSFS 2024 checklist, Hebrew flight simulator guide, Cessna 172 transition, AeroElvira Optica, Aeroprakt A-32 Vixxen, Beechcraft T-34B Mentor, Britten-Norman Trislander, Cessna 152, de Havilland Tiger Moth, Diamond DA42, VATSIM, VATIL</sub></p>
