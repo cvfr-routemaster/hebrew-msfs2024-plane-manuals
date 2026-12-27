@@ -4,12 +4,14 @@
 import argparse
 from html import escape, unescape
 from html.parser import HTMLParser
+import json
 from pathlib import Path
 import re
 from urllib.parse import quote
 
 
 REPO = Path(__file__).resolve().parents[1]
+FLIGHT_MODE = Path(__file__).with_name("flight_mode")
 GITHUB = "https://github.com/cvfr-routemaster/hebrew-msfs2024-plane-manuals"
 SITE = "https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals"
 HEADING = re.compile(r"(#{1,6}) (.+)")
@@ -90,17 +92,17 @@ PAGE = """<!doctype html>
       table {{ min-width: 0; }}
     }}
   </style>
-</head>
+{flight_head}</head>
 <body>
-  <nav aria-label="ניווט במדריך">
-    <a class="nav-button" href="{site}/#aircraft">לכל המדריכים</a>
+  <nav{nav_id} aria-label="ניווט במדריך">
+{controls_start}    <a class="nav-button" href="{site}/#aircraft">לכל המדריכים</a>
     <a class="nav-button" href="{source}">קובץ המקור ב־<span dir="ltr">GitHub</span></a>
     <button class="nav-button" type="button" id="theme-toggle" hidden><span lang="he">מצב בהיר</span> · <span lang="en" dir="ltr">Light mode</span></button>
-  </nav>
+{flight_navigation}  </nav>
   <main>
 {content}
   </main>
-  <footer lang="en" dir="ltr">
+{flight_screen}  <footer lang="en" dir="ltr">
     <p>Guide text is licensed under <a href="{github}/blob/main/LICENSE">CC BY-NC-SA 4.0</a>.
     Simulator screenshots are excluded from that license.</p>
     <p>Microsoft Flight Simulator 2024 © Microsoft Corporation. Hebrew Aircraft Starter Kits for Simulated Flight was created under Microsoft's
@@ -109,6 +111,43 @@ PAGE = """<!doctype html>
 </body>
 </html>
 """
+
+FLIGHT_NAVIGATION = """    <button class="nav-button" type="button" id="flight-toggle" aria-pressed="false" hidden>
+      <span lang="he">מצב טיסה</span> · <span lang="en" dir="ltr">Flight Mode</span>
+    </button>
+    </div>
+    <div id="flight-nav" aria-label="תצוגות במצב טיסה" role="group" hidden>
+      <div class="flight-sequence" role="group" aria-label="ניווט בין בד״חים רגילים">
+        <button class="nav-button" type="button" id="checklist-prev" hidden>הבד״ח הקודם</button>
+        <button class="nav-button" type="button" data-flight-view="index" aria-pressed="false">בד״חים רגילים</button>
+        <button class="nav-button" type="button" id="checklist-next" hidden>הבד״ח הבא</button>
+      </div>
+      <div class="flight-sequence" role="group" aria-label="ניווט בין בד״חי חירום">
+        <button class="nav-button" type="button" data-flight-view="emergencies" aria-pressed="false">בד״חי חירום</button>
+      </div>
+      <button class="nav-button" type="button" data-flight-view="speeds" aria-pressed="false">מהירויות <bdi>V</bdi></button>
+      <button class="nav-button" type="button" data-flight-view="cruise" aria-pressed="false">ביצועי שיוט</button>
+    </div>
+"""
+
+FLIGHT_SCREEN = """  <section id="flight-screen" aria-label="מצב טיסה" hidden>
+    <div id="flight-content"></div>
+  </section>
+"""
+
+
+def flight_markup(profile):
+    if profile is None:
+        return dict(flight_head="", nav_id="", controls_start="", flight_navigation="", flight_screen="")
+
+    style = (FLIGHT_MODE / "flight-mode.css").read_text(encoding="utf-8")
+    script = (FLIGHT_MODE / "flight-mode.js").read_text(encoding="utf-8")
+    config = json.dumps(profile, ensure_ascii=False).replace("<", "\\u003c")
+    head = (f"<style>\n{style}</style>\n"
+            f'<script type="application/json" id="flight-config">{config}</script>\n'
+            f"<script>\n{script}</script>\n")
+    return dict(flight_head=head, nav_id=' id="manual-nav"', controls_start='    <div class="manual-controls">\n',
+                flight_navigation=FLIGHT_NAVIGATION, flight_screen=FLIGHT_SCREEN)
 
 
 class KitHTML(HTMLParser):
@@ -123,7 +162,7 @@ class KitHTML(HTMLParser):
             raise ValueError(f"Unsupported HTML: </{tag}>")
 
 
-def convert(source):
+def convert(source, flight_profile=None):
     aircraft = source.parent.name
     title = None
     anchors = set()
@@ -186,6 +225,7 @@ def convert(source):
         title=escape(title), aircraft=quote(aircraft), site=SITE, github=GITHUB,
         source=f"{GITHUB}/blob/main/{quote(aircraft)}/{quote(source.name)}",
         content="\n".join(content),
+        **flight_markup(flight_profile),
     ).encode("utf-8")
     return files
 
@@ -207,8 +247,9 @@ def main():
         if REPO.is_relative_to(output) or any(output.is_relative_to(p.parent) for p in sources):
             raise ValueError("Choose an output folder outside the source manuals")
         files = {}
+        profiles = json.loads((FLIGHT_MODE / "aircraft.json").read_text(encoding="utf-8"))
         for source in sources:
-            files.update(convert(source))
+            files.update(convert(source, profiles.get(source.parent.name)))
         existing = {
             p.relative_to(output).as_posix()
             for p in output.rglob("*") if p.is_file()

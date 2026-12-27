@@ -465,8 +465,8 @@
 </tr>
 <tr>
 <td dir="rtl" align="right"><span dir="ltr">Vfe</span> — מעבר ל־<span dir="ltr">10°</span></td>
-<td dir="rtl" align="right">מדפים <span dir="ltr">20°–30°: </span><span dir="rtl"><span dir="ltr">85&nbsp;KIAS</span>&nbsp;<span dir="ltr">[157&nbsp;kph]</span></span></td>
-<td dir="rtl" align="right">מדפים <span dir="ltr">20°–50°: </span><span dir="rtl"><span dir="ltr">90&nbsp;KIAS</span>&nbsp;<span dir="ltr">[167&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right">מדפים <span dir="ltr">20°–30°</span><br><span dir="rtl"><span dir="ltr">85&nbsp;KIAS</span>&nbsp;<span dir="ltr">[157&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right">מדפים <span dir="ltr">20°–50°</span><br><span dir="rtl"><span dir="ltr">90&nbsp;KIAS</span>&nbsp;<span dir="ltr">[167&nbsp;kph]</span></span></td>
 </tr>
 <tr>
 <td dir="rtl" align="right">שיוט מבני מרבי, <span dir="ltr">Vno</span></td>
