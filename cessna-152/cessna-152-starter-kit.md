@@ -297,7 +297,7 @@
 <li dir="rtl">רדיו וניווט — הפעל והגדר לפי הטיסה.</li>
 <li dir="rtl">מד גובה — כוון ל־<span dir="ltr">QNH</span> של השדה.</li>
 <li dir="rtl">טרנספונדר — קוד ומצב לפי ההנחיה המקומית או הבקרה.</li>
-<li dir="rtl"><strong>בפיקוח, בקש הסעה והקרא בחזרה מסלול ונקודות עצירה. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> מיקום ויעד הסעה אם הדבר מסייע לתנועה.</strong></li>
+<li dir="rtl"><strong>בפיקוח, בקש הסעה והקרא בחזרה מסלול ונקודות עצירה. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> מיקום ויעד הסעה אם הדבר מסייע לתנועות שכנות.</strong></li>
 <li dir="rtl">בלם חניה — שחרר. בלמים — בדוק בתחילת התנועה.</li>
 <li dir="rtl">הסעה — שמור מהירות נמוכה והתאם את מצב ההגאים לכיוון הרוח.</li>
 </ol>
@@ -345,7 +345,7 @@
 <li dir="rtl">טיפוס בדרך — <span dir="rtl"><span dir="ltr">70&#8288;–&#8288;80&nbsp;KIAS</span>&nbsp;<span dir="ltr">[130&#8288;–&#8288;148&nbsp;kph]</span></span>. אם נדרש שיעור טיפוס מרבי בגובה פני הים, יעד <span dir="rtl"><span dir="ltr">67&nbsp;KIAS</span>&nbsp;<span dir="ltr">[124&nbsp;kph]</span></span>.</li>
 <li dir="rtl">תערובת — עשירה מתחת ל־<span dir="rtl"><span dir="ltr">3,000&nbsp;ft</span>&nbsp;<span dir="ltr">[914&nbsp;m]</span></span>. מעל גובה זה, דלל לסל״ד מרבי בכוח טיפוס מלא.</li>
 <li dir="rtl">מנוע — סרוק לחץ וטמפרטורת שמן. נתיב ומרווח מכשולים — אמת.</li>
-<li dir="rtl"><strong>בפיקוח, דווח או עבור לתדר הבא לפי ההנחיה. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> כיוון יציאה אם הדבר מסייע לתנועה.</strong></li>
+<li dir="rtl"><strong>בפיקוח, דווח או עבור לתדר הבא לפי ההנחיה. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> כיוון יציאה אם הדבר מסייע לתנועות שכנות.</strong></li>
 </ol>
 
 ## בד״ח שיוט
@@ -354,7 +354,7 @@
 <li dir="rtl">התייצב בגובה, בחר סל״ד מהטבלה וקזז.</li>
 <li dir="rtl">תערובת — דלל בהדרגה עד שיא סל״ד והמשך עד ירידה של <span dir="ltr">25–50 RPM</span>. בכוח נמוך, העשר מעט אם המנוע פועל בחספוס.</li>
 <li dir="rtl">דלק, מנוע ונתיב — בדוק כמות, קצב צריכה משוער, חיוויי מנוע ומרווח ממכשולים.</li>
-<li dir="rtl"><strong>בהחלפת תדר, דווח לפי הנחיית הפיקוח. ללא פיקוח, האזן ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> ודווח כאשר הדבר מסייע לתנועה.</strong></li>
+<li dir="rtl"><strong>בהחלפת תדר, דווח לפי הנחיית הפיקוח. ללא פיקוח, האזן ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> ודווח כאשר הדבר מסייע לתנועות שכנות.</strong></li>
 </ol>
 
 <p dir="rtl"><strong>הגדרות שיוט בגובה נמוך</strong></p>
@@ -396,7 +396,7 @@
 <li dir="rtl">תערובת — <span dir="ltr">RICH</span>.</li>
 <li dir="rtl">חימום קרבורטור — הפעל חום מלא לפני הפחתת סל״ד מתחת לקשת הירוקה של מד הסל״ד, <strong>ותמיד לפני הורדה לסרק</strong>.</li>
 <li dir="rtl">מצערת — הפחת בהדרגה.</li>
-<li dir="rtl"><strong>בפיקוח, דווח מיקום וכוונות ובקש הוראות הצטרפות. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> מיקום ואופן הצטרפות לפי התנועה.</strong></li>
+<li dir="rtl"><strong>בפיקוח, דווח מיקום וכוונות ובקש הוראות הצטרפות. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> מיקום ואופן הצטרפות בהתאם לתנועות השכנות.</strong></li>
 <li dir="rtl">חגורות ודלתות — מאובטחות. אורות נחיתה — לפי הצורך.</li>
 <li dir="rtl">מדפים — האט ל־<span dir="rtl"><span dir="ltr">85&nbsp;KIAS</span>&nbsp;<span dir="ltr">[157&nbsp;kph]</span></span> או פחות לפני הוצאה.</li>
 </ol>
@@ -404,7 +404,7 @@
 ## בד״ח נחיתה
 
 <ol dir="rtl" type="1">
-<li dir="rtl"><strong>בפיקוח, קבל אישור נחיתה. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> סופית ומסלול אם הדבר מסייע לתנועה.</strong></li>
+<li dir="rtl"><strong>בפיקוח, קבל אישור נחיתה. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> סופית ומסלול אם הדבר מסייע לתנועות שכנות.</strong></li>
 <li dir="rtl">יעד גישה רגילה — <span dir="rtl"><span dir="ltr">65&nbsp;KIAS</span>&nbsp;<span dir="ltr">[120&nbsp;kph]</span></span> עם מדפים למעלה או <span dir="rtl"><span dir="ltr">60&nbsp;KIAS</span>&nbsp;<span dir="ltr">[111&nbsp;kph]</span></span> עם מדפים למטה.</li>
 <li dir="rtl">שדה קצר בתנאי אוויר חלק — מדפים <span dir="ltr">30°</span>, יעד <span dir="rtl"><span dir="ltr">54&nbsp;KIAS</span>&nbsp;<span dir="ltr">[100&nbsp;kph]</span></span> עד פינוי המכשול.</li>
 <li dir="rtl">אם הגישה אינה יציבה ויש די כוח לטיפוס, עבור לבד״ח הליכה סביב.</li>
@@ -428,7 +428,7 @@
 <li dir="rtl">פנה את המסלול ועבור את קו ההמתנה במלואו לפני שינוי תצורה.</li>
 <li dir="rtl">מדפים — <span dir="ltr">UP</span>. חימום קרבורטור — <span dir="ltr">COLD</span>.</li>
 <li dir="rtl">אורות — התאם להסעה. טרנספונדר — לפי נוהל השדה.</li>
-<li dir="rtl"><strong>בפיקוח, דווח מסלול פנוי ובקש הסעה לחניה לפי ההנחיה. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> שהמסלול פנוי אם הדבר מסייע לתנועה.</strong></li>
+<li dir="rtl"><strong>בפיקוח, דווח מסלול פנוי ובקש הסעה לחניה לפי ההנחיה. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> שהמסלול פנוי אם הדבר מסייע לתנועות שכנות.</strong></li>
 </ol>
 
 ## בד״ח כיבוי ואבטחה
@@ -477,7 +477,7 @@
 <li dir="rtl">פריימר — בפנים ונעול. ברז דלק — <span dir="ltr">ON</span>.</li>
 <li dir="rtl">תערובת — <span dir="ltr">RICH</span>. הצתה — <span dir="ltr">BOTH</span>, או <span dir="ltr">START</span> אם המדחף עצר.</li>
 <li dir="rtl">אם הכוח לא חוזר, נחת במסלול אם הוא בהישג גלישה. אחרת, עבור לבד״ח נחיתת חירום מחוץ לשדה ללא כוח.</li>
-<li dir="rtl"><strong>בפיקוח, הכרז חירום ומסור מיקום וכוונות אם העומס מאפשר. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> מיקום וכוונות בהתאם לתנועה.</strong></li>
+<li dir="rtl"><strong>בפיקוח, הכרז חירום ומסור מיקום וכוונות אם העומס מאפשר. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> מיקום וכוונות בהתאם לתנועות השכנות.</strong></li>
 </ol>
 
 ## נחיתת חירום מחוץ לשדה ללא כוח

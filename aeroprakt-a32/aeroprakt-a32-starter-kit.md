@@ -18,7 +18,7 @@
 ![תא הטייס של Explorer עם G5 משמאל, G3X Touch במרכז ומכשיר הניווט מימין](assets/explorer-cockpit.png)
 
 <ul dir="rtl">
-<li dir="rtl"><strong>ראות והסעה</strong> — הדלתות השקופות עוזרות לראות את הקרקע ואת התנועה לצדדים. הדוושות מכוונות את גלגל האף וידית אחת מפעילה את שני הבלמים. הורד מצערת לסרק לפני עצירה והפעל את הבלם בעדינות.</li>
+<li dir="rtl"><strong>ראות והסעה</strong> — הדלתות השקופות עוזרות לראות את הקרקע ותנועות שכנות. הדוושות מכוונות את גלגל האף וידית אחת מפעילה את שני הבלמים. הורד מצערת לסרק לפני עצירה והפעל את הבלם בעדינות.</li>
 <li dir="rtl"><strong>הגאים ורוח</strong> — המטוס קל יותר מהססנה ומגיב היטב לתיקונים קטנים. התאם את הדוושות והמאזנות לרוח והקפד על מהירות גישה יציבה. במשבי רוח חזקים המטוס נזרק בקלות. טיסה בתנאי רוח חזקה אינה מומלצת.</li>
 <li dir="rtl"><strong>המראה ונחיתה</strong> — בוויקסן המאזנות משמשות גם כמדפים <span dir="ltr">(Flaperons)</span>. מצבי המדפים הם מקופל <span dir="ltr">(0°)</span>, ביניים <span dir="ltr">(10°)</span> ומלא <span dir="ltr">(20°)</span>. הוצא מדפים רק בתוך תחום המהירות שלהם. בהליכה סביב הפחת את המדפים בהדרגה לאחר טיפוס מבוסס ובגובה בטוח.</li>
 <li dir="rtl"><strong>מצערת בלבד</strong> — מערכת ניהול המנוע שולטת בהזרקה ובהצתה. אין ידית תערובת או ידית פסיעת מדחף. מד הסל״ד מציג את מהירות המנוע. תיבת ההפחתה גורמת למדחף להסתובב לאט יותר מהמנוע.</li>
@@ -41,7 +41,7 @@
 
 ### קשר בסימולטור
 
-<p dir="rtl">ברשת <span dir="ltr">VATSIM</span>, תדר תיאום התנועה בשדה ללא פיקוח נקרא <span dir="rtl"><span dir="ltr">CTAF</span> <span dir="ltr">(Common Traffic Advisory Frequency)</span></span> כאשר הוקצה לשדה תדר ייעודי. במקומות שבהם אין תדר ייעודי, ובהם ישראל, השתמש ב־<span dir="ltr">UNICOM</span> בתדר <span dir="ltr">122.800&nbsp;MHz</span>. הביטוי <span dir="ltr">UNICOM/CTAF</span> בבד״ח מציין את תדר התיאום החל בשדה.</p>
+<p dir="rtl">ברשת <span dir="ltr">VATSIM</span>, תדר התיאום עם תנועות שכנות בשדה ללא פיקוח נקרא <span dir="rtl"><span dir="ltr">CTAF</span> <span dir="ltr">(Common Traffic Advisory Frequency)</span></span> כאשר הוקצה לשדה תדר ייעודי. במקומות שבהם אין תדר ייעודי, ובהם ישראל, השתמש ב־<span dir="ltr">UNICOM</span> בתדר <span dir="ltr">122.800&nbsp;MHz</span>. הביטוי <span dir="ltr">UNICOM/CTAF</span> בבד״ח מציין את תדר התיאום החל בשדה.</p>
 
 <table dir="rtl" width="100%">
 <thead>
@@ -417,7 +417,7 @@
 <li dir="rtl">מצערת – כ־<span dir="ltr">50%</span> בתנאי טמפרטורה רגילים.</li>
 <li dir="rtl">נצנוץ <span dir="ltr">(STROBE)</span> – <span dir="ltr">ON</span>.</li>
 <li dir="rtl"><strong>עם פיקוח, קבל מרשה התנעה אם נדרש.</strong></li>
-<li dir="rtl"><strong>ללא פיקוח, האזן ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> ודווח כוונת התנעה לפי התנועה.</strong></li>
+<li dir="rtl"><strong>ללא פיקוח, האזן ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> ודווח כוונת התנעה אם הדבר מסייע לתנועות שכנות.</strong></li>
 <li dir="rtl">משאבה ראשית <span dir="ltr">(Pump 1)</span> – <span dir="ltr">ON</span>.</li>
 <li dir="rtl">משאבת גיבוי <span dir="ltr">(Pump 2)</span> – <span dir="ltr">OFF</span>.</li>
 <li dir="rtl"><span dir="ltr">Lane&nbsp;A – ON</span>.</li>
@@ -536,7 +536,7 @@
 <li dir="rtl">מכשירי מנוע – בדוק.</li>
 <li dir="rtl">מקזז גובה – התאם.</li>
 <li dir="rtl">פנס נחיתה – כבה בעזיבת ההקפה או השדה.</li>
-<li dir="rtl"><strong>דווח עזיבה לפיקוח לפי ההנחיות, או ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> לפי התנועה.</strong></li>
+<li dir="rtl"><strong>דווח עזיבה לפיקוח לפי ההנחיות, או ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> בהתאם לתנועות השכנות.</strong></li>
 </ol>
 
 ## בד״ח שיוט
