@@ -476,11 +476,11 @@
 <li dir="rtl">חימום קרבורטור — חום מלא.</li>
 <li dir="rtl">פריימר — בפנים ונעול. ברז דלק — <span dir="ltr">ON</span>.</li>
 <li dir="rtl">תערובת — <span dir="ltr">RICH</span>. הצתה — <span dir="ltr">BOTH</span>, או <span dir="ltr">START</span> אם המדחף עצר.</li>
-<li dir="rtl">אם הכוח לא חוזר, המשך לבד״ח נחיתה ללא כוח.</li>
+<li dir="rtl">אם הכוח לא חוזר, נחת במסלול אם הוא בהישג גלישה. אחרת, עבור לבד״ח נחיתת חירום מחוץ לשדה ללא כוח.</li>
 <li dir="rtl"><strong>בפיקוח, הכרז חירום ומסור מיקום וכוונות אם העומס מאפשר. ללא פיקוח, דווח ב־</strong><span dir="ltr"><strong>UNICOM/CTAF</strong></span><strong> מיקום וכוונות בהתאם לתנועה.</strong></li>
 </ol>
 
-## נחיתה ללא כוח
+## נחיתת חירום מחוץ לשדה ללא כוח
 
 <ol dir="rtl" type="1">
 <li dir="rtl">קבע <span dir="rtl"><span dir="ltr">65&nbsp;KIAS</span>&nbsp;<span dir="ltr">[120&nbsp;kph]</span></span> במדפים למעלה או <span dir="rtl"><span dir="ltr">60&nbsp;KIAS</span>&nbsp;<span dir="ltr">[111&nbsp;kph]</span></span> במדפים למטה.</li>
