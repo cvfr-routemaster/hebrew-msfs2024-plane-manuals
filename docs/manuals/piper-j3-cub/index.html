@@ -1,0 +1,1257 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>בד״ח למטוס פייפר J-3 קאב (J3C-65)</title>
+  <link rel="canonical" href="https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/manuals/piper-j3-cub/">
+  <script>
+    (() => {
+      const key = "flight-aid-manual-theme";
+      const root = document.documentElement;
+      try {
+        if (localStorage.getItem(key) === "light") root.dataset.theme = "light";
+      } catch {}
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const toggle = document.getElementById("theme-toggle");
+        const hebrew = toggle.querySelector('[lang="he"]');
+        const english = toggle.querySelector('[lang="en"]');
+        const updateLabel = () => {
+          const light = root.dataset.theme === "light";
+          hebrew.textContent = light ? "מצב כהה" : "מצב בהיר";
+          english.textContent = light ? "Dark mode" : "Light mode";
+        };
+
+        toggle.addEventListener("click", () => {
+          const theme = root.dataset.theme === "light" ? "dark" : "light";
+          root.dataset.theme = theme;
+          try { localStorage.setItem(key, theme); } catch {}
+          updateLabel();
+        });
+        updateLabel();
+        toggle.hidden = false;
+      });
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1419; --panel: #172029; --text: #e6edf3; --link: #58a6ff; --border: #2a3644;
+      background: var(--bg); color: var(--text);
+    }
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --bg: #fff; --panel: #f1f4f8; --text: #202832; --link: #0759aa; --border: #a9b4bf;
+    }
+    body { margin: 0 auto; max-width: 68rem; padding: 1rem; font: 1rem/1.65 system-ui, sans-serif; }
+    a { color: var(--link); }
+    nav, footer { padding-block: .75rem; border-block-end: 1px solid var(--border); }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; }
+    .nav-button {
+      padding: .3rem .6rem; border: 1px solid var(--border); border-radius: .375rem;
+      background: var(--panel); color: inherit; font: inherit; text-decoration: none; cursor: pointer;
+    }
+    .nav-button:hover { border-color: var(--link); }
+    .nav-button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+    img { max-inline-size: 100%; block-size: auto; }
+    h1 a, h2 a, h3 a, h4 a, h5 a, h6 a { color: inherit; text-decoration: none; }
+    h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover, h6 a:hover { text-decoration: underline; }
+    .table-scroll { max-inline-size: 100%; overflow-x: auto; margin-block: 1rem; }
+    table { width: 100%; min-width: 38rem; table-layout: fixed; border-collapse: collapse; }
+    th, td { border: 1px solid var(--border); padding: .45rem; vertical-align: top; overflow-wrap: anywhere; }
+    th { background: var(--panel); }
+    footer { margin-block-start: 2rem; border-block-start: 1px solid var(--border); font-size: .85rem; }
+    @media print {
+      :root, :root[data-theme] {
+        color-scheme: light;
+        --bg: #fff; --panel: #fff; --text: #000; --link: #000; --border: #767676;
+      }
+      nav { display: none; }
+      table { min-width: 0; }
+    }
+  </style>
+<style>
+.manual-controls,
+#flight-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .65rem;
+}
+
+#flight-nav { flex-basis: 100%; }
+.flight-sequence { display: inline-flex; gap: .35rem; }
+
+#flight-nav[hidden],
+#flight-screen[hidden],
+.flight-sequence[hidden] { display: none; }
+
+html.flight-active,
+html.flight-active body { overflow: hidden; }
+
+html.flight-active body {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  padding-block: .5rem max(.5rem, env(safe-area-inset-bottom));
+}
+
+.flight-active #manual-nav {
+  flex: none;
+  gap: .35rem;
+  padding-block: .25rem .4rem;
+}
+
+#flight-toggle { font-weight: 650; }
+.flight-active .manual-controls a { display: none; }
+.flight-active #flight-toggle { order: -1; }
+
+.flight-active .nav-button {
+  box-sizing: border-box;
+  min-block-size: 44px;
+  touch-action: manipulation;
+}
+
+.flight-active [aria-pressed="true"] {
+  border-color: var(--link);
+  box-shadow: inset 0 -2px var(--link);
+  color: var(--link);
+}
+
+#flight-screen {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-block-size: 0;
+  padding-block-start: .4rem;
+}
+
+.flight-sequence button:disabled { opacity: .5; cursor: default; }
+
+#flight-content {
+  flex: 1;
+  min-block-size: 0;
+  overflow: clip;
+}
+
+.flight-sheet {
+  display: flow-root;
+  font-size: .94rem;
+  line-height: 1.3;
+}
+
+.flight-sheet h2,
+.flight-sheet h3,
+.flight-sheet h4 { margin-block: .45rem .3rem; line-height: 1.2; }
+.flight-sheet h2 { font-size: 1.13rem; }
+.flight-sheet h3 { font-size: 1rem; }
+.flight-sheet h4 { font-size: .94rem; }
+.flight-sheet p { margin-block: .35rem; }
+.flight-sheet ol,
+.flight-sheet ul { margin-block: .3rem; padding-inline-start: 1.6em; }
+.flight-sheet li + li { margin-block-start: .11em; }
+.flight-sheet table { min-width: 0; }
+.flight-sheet table:not(.flight-matrix) { table-layout: auto; }
+.flight-sheet th,
+.flight-sheet td { padding: .31em .44em; }
+.flight-sheet .table-scroll { overflow: visible; margin-block: .4rem; }
+
+.flight-sheet table span[dir="rtl"] > span[dir="ltr"] {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.flight-columns {
+  display: grid;
+  grid-template-columns: repeat(var(--flight-grid-count, 2), minmax(0, 1fr));
+  gap: .85rem;
+  margin-block-start: .35rem;
+}
+
+.flight-columns > section + section {
+  padding-inline-start: .75rem;
+  border-inline-start: 1px solid var(--border);
+}
+
+.flight-sheet .flight-columns + h2 {
+  padding-block-start: .45rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.flight-cruise.flight-columns-three {
+  grid-template-columns: minmax(0, 1.14fr) minmax(0, .77fr) minmax(0, 1.19fr);
+}
+
+.flight-cruise-reference {
+  grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr);
+}
+
+.flight-engine-takeoff {
+  grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
+}
+
+.flight-engine-approach {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+}
+
+.flight-preflight ol {
+  column-count: 3;
+  column-gap: .95rem;
+}
+
+.flight-preflight li { break-inside: avoid; }
+.flight-preflight { margin-block-end: .5rem; }
+
+.flight-checklist-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+}
+
+.flight-checklist-steps ol { padding-inline-start: 1.35em; }
+
+.flight-unit-pair {
+  unicode-bidi: isolate;
+}
+
+.flight-unit-pair > bdi {
+  white-space: nowrap;
+}
+
+.flight-sheet .flight-matrix th,
+.flight-sheet .flight-matrix td {
+  text-align: center;
+}
+
+.flight-sheet .flight-matrix th[scope="row"] {
+  text-align: start;
+}
+
+.flight-sheet .flight-load-matrix th:first-child {
+  inline-size: 24%;
+}
+
+.flight-sheet .flight-cruise .table-scroll {
+  margin-block: .25rem;
+}
+
+.flight-flow {
+  column-count: var(--flight-column-count, 2);
+  column-gap: .85rem;
+  column-rule: 1px solid var(--border);
+}
+
+.flight-flow :is(li, p, h2, h3, h4, .table-scroll) {
+  break-inside: avoid;
+}
+
+.flight-flow :is(h2, h3, h4) {
+  break-after: avoid;
+}
+
+.flight-index {
+  max-inline-size: 56rem;
+}
+
+.flight-index ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.flight-index li + li { margin: 0; }
+.flight-index button {
+  inline-size: 100%;
+  block-size: 100%;
+  text-align: start;
+}
+
+.flight-sheet.flight-compact {
+  font-size: var(--flight-font-size, .875rem);
+  line-height: 1.24;
+}
+
+@media (max-width: 39rem) {
+  .flight-sequence .nav-button { padding-inline: .45rem; }
+}
+
+@media (max-height: 42rem) {
+  html.flight-active body {
+    padding-block: .25rem max(.25rem, env(safe-area-inset-bottom));
+  }
+
+  .flight-active #manual-nav { gap: .25rem; padding-block: .15rem .25rem; }
+  .flight-sheet { line-height: 1.21; }
+  .flight-sheet.flight-compact { line-height: 1.17; }
+  .flight-sheet :is(h2, h3, h4, p, ol, ul) { margin-block: .25rem; }
+  .flight-sheet li + li { margin-block-start: 0; }
+  .flight-sheet :is(th, td) { padding-block: .23em; }
+}
+</style>
+<script type="application/json" id="flight-config">{"title": "Piper J-3 Cub (J3C-65)", "first": "תכנון-והכנה-לטיסה", "emergency": "בד-ח-אובדן-כוח-ונחיתה-ללא-כוח", "speeds": [{"heading": "מהירויות-וביצועים", "compare": true}, {"heading": "מגבלות-מהירות", "compare": true}], "cruise": {"id": "בד-ח-שיוט-והנמכה", "references": []}, "groups": [{"label": "תכנון ולפני התנעה", "ids": ["תכנון-והכנה-לטיסה", "בד-ח-לפני-התנעה"]}, {"label": "התנעה, חימום ומנוע מוצף", "ids": ["בד-ח-התנעה-וחימום", "בד-ח-מנוע-מוצף"]}, {"label": "הסעה והרצת מנוע", "ids": ["בד-ח-הסעה", "בד-ח-הרצת-מנוע-ולפני-המראה"]}, {"label": "לפני נחיתה, נחיתה והליכה סביב", "ids": ["בד-ח-לפני-נחיתה", "בד-ח-נחיתה-והליכה-סביב"]}]}</script>
+<script>
+"use strict";
+
+document.addEventListener("DOMContentLoaded", () => {
+  const guide = document.querySelector("main");
+  const footer = document.querySelector("footer");
+  const blocks = [...guide.querySelector(':scope > [dir="rtl"]').children];
+  const toggle = document.getElementById("flight-toggle");
+  const nav = document.getElementById("flight-nav");
+  const screen = document.getElementById("flight-screen");
+  const content = document.getElementById("flight-content");
+  const previous = document.getElementById("checklist-prev");
+  const next = document.getElementById("checklist-next");
+  const navButtons = [...nav.querySelectorAll("[data-flight-view]")];
+  const checklistGroups = {
+    normal: nav.querySelector('[data-flight-view="index"]').parentElement,
+    emergency: nav.querySelector('[data-flight-view="emergencies"]').parentElement,
+  };
+  const setup = JSON.parse(document.getElementById("flight-config").textContent);
+  const cruiseButton = nav.querySelector('[data-flight-view="cruise"]');
+  const textOf = node => node.textContent.trim().replace(/\s+/g, " ");
+
+  function sectionAt(start) {
+    const level = Number(blocks[start].tagName[1]);
+    const end = blocks.findIndex((block, index) =>
+      index > start && /^H[1-6]$/.test(block.tagName) && Number(block.tagName[1]) <= level
+    );
+    return blocks.slice(start, end < 0 ? blocks.length : end);
+  }
+
+  function section(label) {
+    const start = blocks.findIndex(block => block.matches("h2, h3") && textOf(block) === label);
+    if (start < 0) throw new Error("Missing DA-42 heading: " + label);
+    return sectionAt(start);
+  }
+
+  function reference(label) {
+    const index = blocks.findIndex(block => block.matches(".table-scroll") &&
+      textOf(block.querySelector("th")).startsWith(label));
+    if (index < 0) throw new Error("Missing flight reference table: " + label);
+    return index;
+  }
+
+  function copy(block) {
+    const clone = block.cloneNode(true);
+    if (clone.matches("h1, h2, h3, h4, h5, h6")) {
+      clone.removeAttribute("id");
+      const link = clone.querySelector(":scope > a");
+      if (link) link.replaceWith(...link.childNodes);
+    }
+    return clone;
+  }
+
+  function textBlock(tag, text) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    return node;
+  }
+
+  function appendValue(cell, value) {
+    const pair = value.match(/^([\d−].*?) (\[[^\]]+\])$/);
+    if (pair) {
+      const group = document.createElement("span");
+      group.dir = "rtl";
+      group.className = "flight-unit-pair";
+      for (const [index, part] of pair.slice(1).entries()) {
+        const span = textBlock("bdi", part);
+        span.dir = "ltr";
+        if (index) group.append(" ");
+        group.append(span);
+      }
+      cell.append(group);
+    } else {
+      const span = textBlock("bdi", value);
+      if (/^[\d−+A-Za-z]/.test(value)) span.dir = "ltr";
+      cell.append(span);
+    }
+  }
+
+  function matrix(title, headers, rows, className = "") {
+    const wrapper = document.createElement("div");
+    wrapper.className = "table-scroll";
+    const table = document.createElement("table");
+    table.className = "flight-matrix " + className;
+    table.setAttribute("aria-label", title);
+    const headRow = table.createTHead().insertRow();
+    for (const header of headers) {
+      const cell = document.createElement("th");
+      appendValue(cell, header);
+      cell.scope = "col";
+      headRow.append(cell);
+    }
+    const body = table.createTBody();
+    for (const [label, ...values] of rows) {
+      const row = body.insertRow();
+      const heading = document.createElement("th");
+      appendValue(heading, label);
+      heading.scope = "row";
+      row.append(heading);
+      for (const value of values) appendValue(row.insertCell(), value);
+    }
+    wrapper.append(table);
+    return wrapper;
+  }
+
+  function compactLoad(table) {
+    const temperatures = [-35, -20, -10, 0, 10, 20, 30, 40, 50];
+    const byAltitude = new Map();
+    for (const row of table.querySelectorAll("tbody tr")) {
+      const [altitude, oat, minimum] = [...row.cells].map(textOf);
+      const limits = oat.match(/[−-]?\d+/g).map(value => Number(value.replace("−", "-")));
+      if (!byAltitude.has(altitude)) byAltitude.set(altitude, new Map());
+      const values = byAltitude.get(altitude);
+      for (const temperature of temperatures) {
+        if (temperature < limits[0] || temperature > limits.at(-1)) continue;
+        if (values.has(temperature)) throw new Error("Overlapping LOAD temperatures");
+        values.set(temperature, minimum);
+      }
+    }
+    return matrix("LOAD מזערי לפי גובה לחץ ו־OAT",
+      ["גובה לחץ / OAT", ...temperatures.map(value => String(value).replace("-", "−") + "°C")],
+      [...byAltitude].map(([altitude, values]) => [
+        altitude, ...temperatures.map(value => values.get(value) ?? "—"),
+      ]), "flight-load-matrix");
+  }
+
+  function compactCruise(table) {
+    const powerLevels = ["60%", "75%", "92%"];
+    const speeds = new Map();
+    const fuel = new Map();
+    for (const row of table.querySelectorAll("tbody tr")) {
+      const [altitude, powerLabel, performance] = [...row.cells].map(textOf);
+      const power = powerLabel.match(/^\d+%/)[0];
+      const values = performance.match(/([\d.]+) KTAS\s*\[([\d.]+) kph\]\s*([\d.]+) US gal\/h\s*\[([\d.]+) L\/h\]/);
+      if (!values) throw new Error("Unrecognized DA-42 cruise performance: " + performance);
+      const [, knots, kph, gph, lph] = values;
+      if (!speeds.has(altitude)) speeds.set(altitude, new Map());
+      speeds.get(altitude).set(power, knots + " [" + kph + "]");
+      const flow = gph + " [" + lph + "]";
+      if (fuel.has(power) && fuel.get(power) !== flow) throw new Error("Fuel flow varies by altitude");
+      fuel.set(power, flow);
+    }
+    return matrix("מהירות אמת וצריכת דלק לפי גובה וכוח", ["גובה לחץ", ...powerLevels], [
+      ...[...speeds].map(([altitude, values]) => [altitude, ...powerLevels.map(power => values.get(power))]),
+      ["US gal/h [L/h]", ...powerLevels.map(power => fuel.get(power))],
+    ]);
+  }
+
+  function withoutCessna(block) {
+    const table = copy(block);
+    if (!textOf(table.querySelectorAll("th")[1]).startsWith("Cessna 172")) {
+      throw new Error("Expected a Cessna comparison column");
+    }
+    for (const row of table.querySelectorAll("tr")) row.deleteCell(1);
+    const headers = table.querySelectorAll("th");
+    headers[0].width = "38%";
+    headers[1].width = "62%";
+    return table;
+  }
+
+  function splitList(list, count) {
+    const items = [...list.children];
+    let start = 0;
+    return Array.from({ length: count }, (_, index) => {
+      const part = list.cloneNode(false);
+      part.start = list.start + start;
+      const end = start + Math.ceil((items.length - start) / (count - index));
+      part.append(...items.slice(start, end).map(copy));
+      start = end;
+      return [part];
+    });
+  }
+
+  function compactProcedure(items) {
+    return items.map(block => {
+      if (!block.matches("ol") || block.children.length < 16) return block;
+      const steps = document.createElement("div");
+      steps.className = "flight-checklist-steps";
+      steps.append(...splitList(block, 2).flat());
+      return steps;
+    });
+  }
+
+  function da42Views(views, entries) {
+    const emergencyNotes = section("בד״חי חירום — אובדן מנוע");
+    const planning = section("תכנון והכנה לטיסה");
+    const powerCheck = section("בדיקת כוח זמינה — LOAD מזערי");
+    const taxi = section("בד״ח הסעה").filter(block => !powerCheck.includes(block));
+    const approach = section("מהירויות גישה בשני מנועים");
+    const cruise = section("בד״ח שיוט");
+    const descent = section("בד״ח הנמכה");
+    const cruisePlanning = section("תכנון ביצועים ושיוט");
+    const speedLimits = section("מגבלות מהירות");
+    const speeds = withoutCessna(blocks[reference("מהירויות יעד והזדקרות")]);
+    const limits = withoutCessna(speedLimits.find(block => block.matches(".table-scroll")));
+    const cruiseTable = compactCruise(cruisePlanning.find(block => block.matches(".table-scroll")));
+    const [fastCruise, climb] = [...blocks[reference("ביצועים ושיוט")].querySelectorAll("tbody tr")]
+      .slice(0, 2)
+      .map(row => [...row.cells[2].querySelectorAll('span[dir="rtl"]')].map(textOf));
+    const cruiseSummary = matrix("ביצועים נוספים", ["ביצועים נוספים", "נתון", "תנאים"], [
+      ["שיוט מרבי טיפוסי", fastCruise[0], fastCruise[1] + " · 92%"],
+      ["טיפוס בשני מנועים", climb[0], "פני הים · 92% · מדפים וכן נסע UP"],
+    ]);
+    const cruiseConditions = textBlock("p", "יום תקני, משקל ");
+    appendValue(cruiseConditions, "4,407 lb [1,999 kg]");
+    cruiseConditions.append(", מדפים וכני נסע ", textBlock("bdi", "UP"), ". מהירות אמת ב־",
+      textBlock("bdi", "KTAS [kph]"), " וצריכת דלק לשני מנועים. בדוק ביצועים בפועל.");
+    const cruiseRange = textBlock("p", "באוויר שקט, 60% נותן את הטווח הגדול ביותר מבין הערכים בכל גובה. הערך הטוב בטבלה מתקבל ב־");
+    appendValue(cruiseRange, "12,000 ft [3,658 m]");
+    cruiseRange.append(". ההשוואה אינה כוללת רוח, טיפוס ורזרבות.");
+    const cruiseReference = [
+      cruisePlanning[0], cruiseConditions, cruiseTable, cruiseRange, cruiseSummary,
+      textBlock("p", "נתוני הביצועים הנוספים הם ביום תקני ובאותו משקל. קצב הטיפוס במנוע יחיד תלוי במשקל ובגובה הצפיפות."),
+    ];
+    const preflight = document.createElement("section");
+    preflight.className = "flight-preflight";
+    preflight.append(...[planning[0], cruisePlanning[1], ...planning.slice(1)].map(copy));
+
+    const beforeStart = section("בד״ח לפני התנעה");
+    const start = section("בד״ח התנעה");
+
+    views.set("speeds", {
+        label: "מהירויות V",
+        columns: [[speeds, ...section("שימוש במהירויות").slice(0, 2)], [speedLimits[0], limits]],
+        fixed: true,
+      });
+    views.set("cruise", {
+        label: "שיוט והנמכה",
+        columns: [[...cruise, ...descent], cruiseReference],
+        extraColumns: [cruise, descent, cruiseReference],
+        columnClass: "flight-cruise",
+        fixed: true,
+      });
+
+    // Group consecutive work or decisions made in the same phase. Each source
+    // heading and checklist remains distinct inside the shared sheet.
+    const combined = new Map([
+      [textOf(planning[0]), {
+        label: "תכנון, לפני התנעה והתנעה",
+        first: "בד״ח לפני התנעה", second: "בד״ח התנעה",
+        above: [preflight], extraColumns: [beforeStart, start].map(compactProcedure), fixed: true,
+      }],
+      ["בד״ח לפני הסעה", { label: "לפני הסעה והסעה", second: "בד״ח הסעה" }],
+      ["בד״ח המראה", { label: "המראה וטיפוס", second: "בד״ח טיפוס" }],
+      ["בד״ח לפני נחיתה", { label: "לפני נחיתה ונחיתה", second: "בד״ח נחיתה", above: approach }],
+      ["בד״ח אחרי נחיתה ופינוי מסלול", { label: "פינוי מסלול וכיבוי", second: "בד״ח כיבוי ואבטחה" }],
+      ["אובדן מנוע בריצת ההמראה", {
+        label: "אובדן מנוע בריצה ובהמראה", second: "אובדן מנוע לאחר ניתוק והמשך המראה",
+        columnClass: "flight-engine-takeoff", fixed: true,
+      }],
+      ["גישה ונחיתה עם מנוע אחד", {
+        label: "גישה, נחיתה והליכה סביב עם מנוע אחד", second: "הליכה סביב עם מנוע אחד",
+        columnClass: "flight-engine-approach", fixed: true,
+      }],
+    ]);
+    const joinedHeadings = new Set([
+      textOf(descent[0]),
+      ...[...combined.values()].flatMap(pair => pair.first ? [pair.first, pair.second] : [pair.second]),
+    ]);
+    const startOfChecklists = blocks.indexOf(planning[0]);
+    const startOfEmergency = blocks.indexOf(emergencyNotes[0]);
+    for (const [index, heading] of blocks.entries()) {
+      if (index < startOfChecklists || index === startOfEmergency || !heading.matches("h2")) continue;
+      const title = textOf(heading);
+      if (joinedHeadings.has(title)) continue;
+      const emergency = index > startOfEmergency;
+      const pair = combined.get(title);
+      const name = heading === cruise[0] ? "cruise" : heading.id;
+      const items = pair?.first ? section(pair.first) : sectionAt(index);
+      if (pair) {
+        const other = pair.second === "בד״ח הסעה" ? taxi : section(pair.second);
+        views.set(name, {
+          label: pair.label,
+          columns: [items, other],
+          above: emergency ? emergencyNotes : pair.above,
+          extraColumns: emergency ? [items, other].map(compactProcedure) : pair.extraColumns,
+          columnClass: pair.columnClass,
+          fixed: pair.fixed,
+        });
+      } else if (title === "בד״ח לפני המראה ובדיקת מנועים") {
+        const list = items.find(block => block.matches("ol"));
+        views.set(name, {
+          label: title.replace(/^בד״ח /, ""),
+          above: items.filter(block => block !== list),
+          columns: splitList(list, 2),
+          extraColumns: splitList(list, 3),
+          below: [...powerCheck.slice(0, 2), compactLoad(powerCheck.find(block => block.matches(".table-scroll")))],
+          columnClass: "flight-power-check",
+          fixed: true,
+        });
+      } else if (heading !== cruise[0]) {
+        views.set(name, {
+          label: title.replace(/^בד״ח /, ""),
+          blocks: items,
+          above: emergency ? emergencyNotes : undefined,
+        });
+      }
+      entries.push({ name, label: views.get(name).label, emergency });
+    }
+  }
+
+  function referenceBlocks(spec) {
+    const startSection = spec.heading ? headingIndex(spec.heading) : null;
+    const tableIndex = startSection === null ? reference(spec.table) :
+      startSection + sectionAt(startSection).findIndex(block => block.matches(".table-scroll"));
+    if (!blocks[tableIndex]?.matches(".table-scroll")) throw new Error("Missing table in " + spec.heading);
+    const start = startSection ?? tableIndex;
+    const end = tableIndex + 1 + (spec.after ?? 0);
+    const selected = blocks.slice(start, end);
+    return selected.map(block => block === blocks[tableIndex] && spec.compare ? withoutCessna(block) : block);
+  }
+
+  function headingIndex(id) {
+    const index = blocks.findIndex(block => block.id === id && block.matches("h2, h3"));
+    if (index < 0) throw new Error("Missing flight heading: " + id);
+    return index;
+  }
+
+  function publishedViews(views, entries) {
+    const start = headingIndex(setup.first);
+    const emergencyStart = setup.emergency ? headingIndex(setup.emergency) : blocks.length;
+    const headings = blocks.slice(start).filter(block => block.matches("h2"));
+    const groups = new Map(setup.groups.map(group => [group.ids[0], group]));
+
+    const speedColumns = setup.speeds.map(referenceBlocks);
+    views.set("speeds", {
+      label: "מהירויות V",
+      blocks: speedColumns.length === 1 ? speedColumns[0] : undefined,
+      columns: speedColumns.length > 1 ? speedColumns : undefined,
+      fixed: true,
+    });
+
+    for (let i = 0; i < headings.length;) {
+      const heading = headings[i];
+      const group = groups.get(heading.id);
+      const source = headings.slice(i, i + (group?.ids.length ?? 1));
+      const emergency = blocks.indexOf(heading) >= emergencyStart;
+      if (group && group.ids.some((id, index) => source[index]?.id !== id)) {
+        throw new Error("Flight Mode group must follow the published checklist order: " + group.label);
+      }
+      const procedures = source.map(item => sectionAt(blocks.indexOf(item)));
+      const cruise = heading.id === setup.cruise.id;
+      const name = cruise ? "cruise" : heading.id;
+      const label = group?.label ?? textOf(heading).replace(/^בד[״"]ח /, "");
+      const references = cruise ? setup.cruise.references.flatMap(referenceBlocks) : [];
+      const below = group?.lastBelow ? procedures.at(-1) : undefined;
+      let columns = below ? procedures.slice(0, -1) : procedures;
+      if (cruise && setup.cruise.tableBeforeSteps) {
+        const [title, ...cruiseBlocks] = procedures[0];
+        const steps = cruiseBlocks.findIndex(block => block.matches("ol"));
+        if (steps < 0) throw new Error("Missing cruise checklist steps");
+        columns = [[title, ...cruiseBlocks.slice(steps), ...procedures.slice(1).flat()],
+          [...cruiseBlocks.slice(0, steps), ...references]];
+      } else if (references.length) {
+        const summary = setup.cruise.summary ? referenceBlocks(setup.cruise.summary) : [];
+        columns = [[...procedures.flat(), ...summary], references];
+      }
+      views.set(name, {
+        label,
+        source: source.map(item => item.id),
+        blocks: columns.length === 1 ? columns[0] : undefined,
+        columns: columns.length > 1 ? columns : undefined,
+        below,
+        extraColumns: columns.length > 1 ? columns.map(compactProcedure) : undefined,
+        columnClass: cruise && setup.cruise.tableBeforeSteps ? "flight-cruise-reference" : undefined,
+        fixed: columns.length > 1,
+      });
+      entries.push({ name, label, emergency });
+      i += source.length;
+    }
+  }
+
+  const views = new Map([
+    ["index", { label: "בד״חים רגילים", list: "normal" }],
+    ["emergencies", { label: "בד״חי חירום", list: "emergency" }],
+  ]);
+  const entries = [];
+  if (setup.da42) da42Views(views, entries);
+  else publishedViews(views, entries);
+  const checklists = {
+    normal: entries.filter(entry => !entry.emergency),
+    emergency: entries.filter(entry => entry.emergency),
+  };
+  checklistGroups.emergency.hidden = !checklists.emergency.length;
+  cruiseButton.hidden = !views.has("cruise");
+
+  let active = false;
+  let selected = "index";
+  let guidePosition = 0;
+  let resizeFrame;
+
+  function sheet() {
+    const article = document.createElement("article");
+    article.className = "flight-sheet";
+    return article;
+  }
+
+  function renderIndex(list) {
+    const node = sheet();
+    node.classList.add("flight-index");
+    const title = views.get(selected).label;
+    const items = document.createElement("ul");
+    node.append(textBlock("h2", title), items);
+    for (const entry of checklists[list]) {
+      const item = document.createElement("li");
+      const button = textBlock("button", entry.label);
+      button.type = "button";
+      button.className = "nav-button";
+      button.dataset.selection = entry.name;
+      button.addEventListener("click", () => choose(entry.name));
+      item.append(button);
+      items.append(item);
+    }
+    return node;
+  }
+
+  function render(view, format, fontSize) {
+    if (view.list) return renderIndex(view.list);
+    const node = sheet();
+    node.dataset.layout = format;
+    if (view.source) node.dataset.procedures = view.source.join(" ");
+    if (fontSize) {
+      node.classList.add("flight-compact");
+      node.style.setProperty("--flight-font-size", fontSize + "rem");
+    }
+    node.append(...(view.above ?? []).map(copy));
+    const items = view.blocks ?? view.columns.flat();
+    if (view.columns && ["columns", "extra-columns"].includes(format)) {
+      const groups = format === "extra-columns" ? view.extraColumns : view.columns;
+      const columns = document.createElement("div");
+      columns.className = "flight-columns";
+      if (groups.length === 3) columns.classList.add("flight-columns-three");
+      columns.style.setProperty("--flight-grid-count", String(groups.length));
+      if (view.columnClass) columns.classList.add(view.columnClass);
+      for (const group of groups) {
+        const column = document.createElement("section");
+        column.append(...group.map(copy));
+        columns.append(column);
+      }
+      node.append(columns);
+    } else if (format === "flow") {
+      const columns = document.createElement("div");
+      columns.className = "flight-flow";
+      columns.append(...items.map(copy));
+      node.append(columns);
+    } else {
+      node.append(...items.map(copy));
+    }
+    node.append(...(view.below ?? []).map(copy));
+    return node;
+  }
+
+  function fits(node) {
+    content.replaceChildren(node);
+    return node.scrollWidth <= content.clientWidth + 1 &&
+      node.getBoundingClientRect().height <= content.clientHeight;
+  }
+
+  function layout() {
+    if (!active) return;
+    const view = views.get(selected);
+    const preferred = view.columns ? "columns" : "plain";
+    for (const size of [null, .875, .83, .8]) {
+      if (fits(render(view, preferred, size))) return;
+      if (view.list) break;
+      if (!view.fixed && fits(render(view, "flow", size))) return;
+    }
+    if (view.extraColumns) {
+      for (const size of [.875, .83, .8]) {
+        if (fits(render(view, "extra-columns", size))) return;
+      }
+    }
+    const fallback = sheet();
+    fallback.dataset.tooSmall = "";
+    fallback.append(textBlock("h2", view.label),
+      textBlock("p", "אין די מקום להצגת הדף במצב טיסה. הגדל את חלון התצוגה או שנה את כיוון המסך."));
+    content.replaceChildren(fallback);
+  }
+
+  function choose(view) {
+    if (view === "emergencies" && checklists.emergency.length === 1) {
+      view = checklists.emergency[0].name;
+    }
+    selected = view;
+    const entry = entries.find(item => item.name === view);
+    for (const button of navButtons) {
+      const tab = button.dataset.flightView;
+      const activeTab = tab === view || (tab === "index" && entry && !entry.emergency && view !== "cruise") ||
+        (tab === "emergencies" && entry?.emergency);
+      button.setAttribute("aria-pressed", String(Boolean(activeTab)));
+    }
+    const category = entry?.emergency ? "emergency" : "normal";
+    const sequence = checklists[category];
+    const hasSequence = Boolean(entry) && sequence.length > 1;
+    const position = sequence.indexOf(entry);
+    const group = checklistGroups[category];
+    if (hasSequence && previous.parentElement !== group) {
+      group.prepend(previous);
+      group.append(next);
+    }
+    for (const [button, offset] of [[previous, -1], [next, 1]]) {
+      const destination = hasSequence ? sequence[position + offset] : undefined;
+      button.hidden = !hasSequence;
+      button.disabled = !destination;
+      button.dataset.selection = destination?.name ?? "";
+      button.title = destination?.label ?? "";
+    }
+    layout();
+  }
+
+  for (const button of navButtons) {
+    button.addEventListener("click", () => choose(button.dataset.flightView));
+  }
+  for (const button of [previous, next]) {
+    button.addEventListener("click", () => choose(button.dataset.selection));
+  }
+  window.addEventListener("resize", () => {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(layout);
+  });
+
+  toggle.addEventListener("click", () => {
+    active = !active;
+    if (active) guidePosition = window.scrollY;
+    document.documentElement.classList.toggle("flight-active", active);
+    toggle.setAttribute("aria-pressed", String(active));
+    guide.hidden = active;
+    footer.hidden = active;
+    nav.hidden = !active;
+    screen.hidden = !active;
+    if (active) {
+      window.scrollTo(0, 0);
+      choose(selected);
+    } else {
+      window.scrollTo(0, guidePosition);
+    }
+  });
+
+  toggle.hidden = false;
+});
+</script>
+</head>
+<body>
+  <nav id="manual-nav" aria-label="ניווט במדריך">
+    <div class="manual-controls">
+    <a class="nav-button" href="https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals/#aircraft">לכל המדריכים</a>
+    <a class="nav-button" href="https://github.com/cvfr-routemaster/hebrew-msfs2024-plane-manuals/blob/main/piper-j3-cub/piper-j3-cub-starter-kit.md">קובץ המקור ב־<span dir="ltr">GitHub</span></a>
+    <button class="nav-button" type="button" id="theme-toggle" hidden><span lang="he">מצב בהיר</span> · <span lang="en" dir="ltr">Light mode</span></button>
+    <button class="nav-button" type="button" id="flight-toggle" aria-pressed="false" hidden>
+      <span lang="he">מצב טיסה</span> · <span lang="en" dir="ltr">Flight Mode</span>
+    </button>
+    </div>
+    <div id="flight-nav" aria-label="תצוגות במצב טיסה" role="group" hidden>
+      <div class="flight-sequence" role="group" aria-label="ניווט בין בד״חים רגילים">
+        <button class="nav-button" type="button" id="checklist-prev" hidden>הבד״ח הקודם</button>
+        <button class="nav-button" type="button" data-flight-view="index" aria-pressed="false">בד״חים רגילים</button>
+        <button class="nav-button" type="button" id="checklist-next" hidden>הבד״ח הבא</button>
+      </div>
+      <div class="flight-sequence" role="group" aria-label="ניווט בין בד״חי חירום">
+        <button class="nav-button" type="button" data-flight-view="emergencies" aria-pressed="false">בד״חי חירום</button>
+      </div>
+      <button class="nav-button" type="button" data-flight-view="speeds" aria-pressed="false">מהירויות <bdi>V</bdi></button>
+      <button class="nav-button" type="button" data-flight-view="cruise" aria-pressed="false">ביצועי שיוט</button>
+    </div>
+  </nav>
+  <main>
+<!-- Explicit RTL lists and HTML tables preserve GitHub direction and column widths. -->
+<div dir="rtl" lang="he">
+
+<h1 id="בד-ח-למטוס-פייפר-j-3-קאב-j3c-65"><a href="#בד-ח-למטוס-פייפר-j-3-קאב-j3c-65">בד״ח למטוס פייפר <span dir="ltr">J-3</span> קאב <span dir="ltr">(J3C-65)</span></a></h1>
+
+<p dir="rtl"><strong>!!! לשימוש סימולטור בלבד !!!</strong></p>
+
+<p dir="rtl">מיועד לשימוש עם <span dir="ltr">Microsoft Flight Simulator 2024</span> ומודול <span dir="ltr">Piper J-3 Cub</span> של <span dir="ltr">Classic Aircraft Simulations</span>. התצורה במדריך כוללת גם את המוד <a href="https://hangaraddons.com/addons/msfs-2024/aircraft/cas-j3-cub-realism-mod-0e56d05e"><span dir="ltr">CAS J3 Cub Realism Mod</span></a> של <span dir="ltr">Interurbes</span>.</p>
+
+<img src="assets/piper-j3-cub-llhz.png" alt="פייפר J-3 קאב 4X-AMY ברחבה בהרצליה (LLHZ)">
+
+<h2 id="היסטוריה"><a href="#היסטוריה">היסטוריה</a></h2>
+
+<p dir="rtl">הפייפר קאב הוא מטוס אימון שטס לראשונה בסוף שנות ה־&#8288;<span dir="ltr">30</span>. אם היום אנחנו חושבים על הססנה <span dir="ltr">172</span> (או על ה־&#8288;<span dir="ltr">152</span>) כשאומרים "לימוד טיסה", בשנות ה־&#8288;<span dir="ltr">40</span> חשבו על הקאב. מתחילת הייצור ב־&#8288;<span dir="ltr">1937</span> ועד סיומו ב־&#8288;<span dir="ltr">1947</span> נבנו <span dir="ltr">19,888</span> מטוסים ממשפחת ה־&#8288;<span dir="ltr">J-3</span>, ורבים מהם טסים עד היום. לקראת מלחמת העולם השנייה ובמהלכה, טייסים רבים פגשו את עולם הטיסה לראשונה מאחורי הסטיק של הקאב. כ־&#8288;<span dir="ltr">75%</span> מחניכי תוכנית הכשרת הטייסים האזרחית של ארה״ב התאמנו בו. הביקוש לקאב היה כה גדול שבשיא הייצור בזמן המלחמה ירד מפס הייצור קאב בערך כל <span dir="ltr">20</span> דקות. הצבע הצהוב שנבחר עבורו לצורכי נראות, זיהוי ובטיחות נהיה כל כך מקושר אליו עד שהוא נקרא "צהוב של קאב" <span dir="ltr">(Cub Yellow)</span> עד היום.</p>
+
+<p dir="rtl">בנוסף לאימוני טייסים, הגרסה הצבאית של הקאב, <span dir="ltr">L-4 Grasshopper</span>, שימשה לתצפית, להכוונת אש ארטילרית ולקישור בין יחידות שדה. דגמי המשך (משוכללים יותר ועם מנועים חזקים יותר) שימשו לאימון ראשוני בצבאות רבים. בחיל האוויר הישראלי כונה הסופר קאב מדגם <span dir="ltr">PA-18-150</span> ״חיוויאי״. הוא שימש למיון ולאימון ראשוני בבית הספר לטיסה ויצא משירות ב־&#8288;<span dir="ltr">2003</span>. פיתוחים נוספים הובילו למשפחה מסועפת של מטוסים המשמשים לאימון טיסה, תעופה כללית וגם שימושיים מאוד בטיסות באזורים מרוחקים וחסרי תשתיות <span dir="ltr">(Bush Flying)</span> במקומות כמו אלסקה.</p>
+
+<p dir="rtl">הקאב הוא מטוס "הסטיק והדוושות" <span dir="ltr">(Stick and Rudder)</span> האולטימטיבי. הוא פשוט מאוד מבחינת מערכות (אפילו ביחס לססנה), על גבול הפרימיטיבי, ומלמד הרגלים טובים של הטסה "עם הראש בחוץ" (פשוט כמעט ואין שום דבר להסתכל עליו בפנים). למטוס יש מעט מערכות, ולכן הבד״חים קצרים. לגרסה המקורית לא הייתה מערכת חשמל לציוד תא טייס, וכן הנסע הראשי ספג זעזועים באמצעות מיתרי גומי. המנוע פשוט יחסית לתחזוקה, גם בתנאי שטח. עם כל הפרימיטיביות שלו, המטוס "מתנהג יפה" באוויר, קל להטסה וטס מעולה במהירות איטית. הפשטות והאמינות שלו הקנו לו את הכינוי "המודל <span dir="ltr">T</span> של האוויר" (בהשוואה למודל <span dir="ltr">T</span> האיקוני של פורד בעולם הרכב).</p>
+
+<p dir="rtl">לוח המכוונים של <span dir="ltr">J3C-65</span> קאב. זה כל מה שיש.</p>
+
+<img src="assets/piper-j3-cub-panel.png" alt="לוח המכוונים של הפייפר J3C-65 קאב">
+
+<p dir="rtl">זו לא הגזמה לומר שמדובר באחד המטוסים האגדיים ביותר בהיסטוריה של התעופה, ואחד שהסיפור שלו עדיין לא נגמר.</p>
+
+<h2 id="מעבר-מססנה-172-לקאב"><a href="#מעבר-מססנה-172-לקאב">מעבר מססנה <span dir="ltr">172</span> לקאב</a></h2>
+
+<p dir="rtl">הפייפר קאב הוא מטוס אימון ותיור קל עם כנף עילית, שני מושבים בטנדם ומנוע קונטיננטל של <span dir="ltr">65</span> כ״ס. הוא שימש להכשרת טייסים בהיקף גדול לפני מלחמת העולם השנייה ובמהלכה. נקודת ההשוואה במדריך היא ססנה <span dir="ltr">172SP</span> עם לוח מכשירים אנלוגי.</p>
+
+<ul dir="rtl">
+<li dir="rtl"><strong>מנוע חלש.</strong> משקל ההמראה המרבי של הקאב הוא בערך חצי מזה של הססנה, והספק המנוע הוא קצת יותר משליש. כושר הטיפוס נמוך יותר, במיוחד כשהמטוס עמוס או ביום חם. לאחר הניתוק אפשר להאיץ בגובה נמוך עד למהירות הטיפוס, אם המסלול ומרווח המכשולים מאפשרים.</li>
+<li dir="rtl"><strong>תא טייס בסיסי מאוד.</strong> יש מד סל״ד, מד מהירות, מצפן מגנטי, מד גובה ומדי לחץ וטמפרטורת שמן. כדורית ההחלקה מסייעת בתיאום הפנייה. את מתאם הפנייה, מכשיר הקשר והטרנספונדר אפשר להוסיף בטאבלט. לקראת טיסה ברשת הפעל את הקשר והטרנספונדר.</li>
+<li dir="rtl"><strong>מד המהירות בקאב מציג מייל לשעה </strong><span dir="ltr"><strong>(mph)</strong></span><strong>.</strong> יעדי המהירות בבד״חים ניתנים ביחידות של מד המהירות. בטבלאות מופיעים גם קשרים להשוואה לססנה. רוחות מוצגות בקשרים. הצג את מהירות הקרקע לתכנון במייל לשעה, והשתמש במקבילה בקשרים כשמרחק הנתיב נמדד במייל ימי. להמרה משוערכת בין מייל לקשר אפשר להוריד <span dir="ltr">10%. 55</span> מייל לשעה? כ־&#8288;<span dir="ltr">49–50</span> קשרים.</li>
+<li dir="rtl"><strong>מטיסים מהמושב האחורי.</strong> בטיסת סולו טסים מהמושב האחורי בגלל מרכז הכובד. מכשירי הקשר נמצאים בגב המושב הקדמי ונגישים לטייס מאחור. בהסעה האף מסתיר חלק ניכר מהשטח שלפנים. הראות לצדדים מצוינת.</li>
+<li dir="rtl"><strong>גלגל זנב ובלמי עקב.</strong> מרכז הכובד נמצא מאחורי הגלגלים הראשיים, ולכן סטייה מהציר יכולה להתפתח לזריקת זנב. ממשיכים לעבוד בדוושות גם אחרי הנגיעה. בלמי העקב הם שתי דוושות קטנות בבסיס דוושות הכיוון.</li>
+<li dir="rtl"><strong>מאייד והתנעה ידנית.</strong> ההתנעה מתבצעת בסיבוב ידני של המדחף בסימולטור. המאייד מצריך בדיקה ושימוש בחימום בהנמכה ובגישה. מצב המטוס נשמר בין טיסות, ולכן בתחילת טיסה בודקים את מצב ההצתה, הדלק והסדים.</li>
+<li dir="rtl"><strong>ניהול מהירות ותצורה.</strong> המדחף בעל פסיעה קבועה, והטייס שולט בכוח באמצעות המצערת. אין ידית תערובת או מדפים. את המהירות ואת זווית הגישה מנהלים באמצעות מצב אף, מצערת ותכנון מוקדם. בגלל מהירות השיוט הנמוכה, רוח קדמית משפיעה במידה ניכרת על זמן הטיסה ועל הדלק הנדרש לנתיב טיסה נתון.</li>
+<li dir="rtl"><strong>מכל קדמי ומד דלק מכני.</strong> המכל נמצא לפני תא הנוסעים. מוט צף הבולט ממכסה המכל נותן חיווי גס (מאוד) של המפלס. חשב ואמת בנפרד את כמות הדלק הדרושה לטיסה.</li>
+</ul>
+
+<h3 id="גלגל-זנב-שדה-ראייה-וסחרור-קרקעי"><a href="#גלגל-זנב-שדה-ראייה-וסחרור-קרקעי">גלגל זנב, שדה ראייה וסחרור קרקעי</a></h3>
+
+<p dir="rtl">בהסעה סורקים לפנים דרך החלונות הצדדיים. כשיש מרווח, פניות מתונות לסירוגין <span dir="ltr">(S-Turns)</span> מאפשרות לראות את הנתיב שהאף מסתיר.</p>
+
+<p dir="rtl"><strong>סחרור קרקעי </strong><span dir="ltr"><strong>(Ground Loop)</strong></span> הוא פנייה בלתי נשלטת על הקרקע. מרכז הכובד נמצא מאחורי הגלגלים הראשיים. כשהמטוס מתחיל לסטות, התנופה שלו נוטה להסיט את הזנב החוצה ולהחריף את הסטייה. סטייה קטנה ברוח צד, בנגיעה עם סחיפה או בבלימה לא אחידה יכולה להתפתח במהירות לסחרור שעלול להוביל עד לירידה מהמסלול או לנגיעת קצה כנף בקרקע.</p>
+
+<p dir="rtl">ישנה חשיבות רבה לנחות מיושרים לציר המסלול וללא סחיפה, יש לתקן סטייה מיד בעזרת הגה הכיוון ולהרפות מהתיקון כשהמטוס חוזר לציר. משתמשים בבלמי העקב בעדינות לפי הצורך וממשיכים להיגוי עד העצירה. אחרי נחיתת שלוש נקודות משאירים את הסטיק לאחור כדי להחזיק את גלגל הזנב על הקרקע. בנחיתת גלגלים, הורד את הזנב בשליטה כשהמהירות פוחתת.</p>
+
+<h3 id="קרח-במאייד-וחימום-מאייד"><a href="#קרח-במאייד-וחימום-מאייד">קרח במאייד וחימום מאייד</a></h3>
+
+<p dir="rtl">ירידת הלחץ במעבר האוויר דרך המאייד והתאדות הדלק מקררות את תערובת הדלק והאוויר. כשיש די לחות, מים יכולים לקפוא בתוך המאייד גם כאשר האוויר בחוץ מעל נקודת הקיפאון. הקרח מצר את מעבר האוויר ומפחית את כוח המנוע. בהצטברות קרח המנוע יכול להיחנק ולעצור. הסיכון בולט בהנמכה ובגישה בהספק נמוך, והוא קיים גם בשיוט באוויר לח.</p>
+
+<p dir="rtl">במדחף בעל פסיעה קבועה, ירידה הדרגתית בסל״ד בלי שינוי במצערת היא סימן אפשרי לקרח. בהמשך המנוע עלול לפעול באופן לא חלק. חימום המאייד מזרים אוויר שחומם סביב מערכת הפליטה אל פתח היניקה. הוא מסייע למנוע הצטברות קרח ולהמיס קרח שכבר נוצר. האוויר החם דליל יותר, ולכן הפעלת החימום גורמת בדרך כלל לירידה ראשונית בסל״ד. אם הצטבר קרח, ייתכן שהמנוע יגמגם בתחילה, ואז הסל״ד יתאושש כשהקרח יימס.</p>
+
+<p dir="rtl">ידית חימום המאייד נמצאת לפני הדלת הימנית. הפעל חום מלא לפני הפחתת כוח לסרק, לפני פעולה ממושכת מתחת ל־&#8288;<span dir="ltr">1,900 RPM</span> ובכל חשד לקרח. השתמש בסל״ד עצמו כנקודת ייחוס, כי אין קשת ירוקה במד הסל״ד. כשיש חשד לקרח, השאר חום מלא עד שהמנוע חוזר לפעולה חלקה. האוויר המחומם עוקף את המסנן, ולכן על הקרקע החימום נשאר סגור בשימוש שגרתי על מנת למנוע הצטברות לכלוך.</p>
+
+<h3 id="מכשירים-ופקדים-מהמושב-האחורי"><a href="#מכשירים-ופקדים-מהמושב-האחורי">מכשירים ופקדים מהמושב האחורי</a></h3>
+
+<p dir="rtl">מד המהירות מציג מייל לשעה <span dir="ltr">(mph)</span>. המצפן המגנטי במרכז הלוח, ומד משולב ללחץ ולטמפרטורת שמן בצד ימין. הפריימר בפינה הימנית התחתונה של הלוח. המצערת וידית המקזז נמצאות בצד שמאל. במתג המגנטו שנמצא משמאל למעלה (על החלק הפנימי של כנף שמאל) הסמן הקצר בבסיס הידית מצביע על המצב שנבחר מבין <span dir="ltr">OFF / L / R / BOTH</span>.</p>
+
+<h3 id="דלק-והצתה"><a href="#דלק-והצתה">דלק והצתה</a></h3>
+
+<p dir="rtl">מכל הדלק הקדמי מזין את המנוע דרך ברז ניתוק יחיד, משמאל למושב הקדמי. בכיבוי רגיל מכבים את ההצתה ומשאירים את ברז הדלק פתוח. כיבוי באמצעות הברז מרוקן את תא המצוף במאייד ומקשה על ההתנעה הבאה.</p>
+
+<p dir="rtl">בטאבלט, דף <span dir="ltr"><strong>Weights</strong></span> משמש להעמסה ולתדלוק. דף <span dir="ltr"><strong>Engine</strong></span> מציג את מצב המנוע ואת ההמלצה לכמות הפריימינג ולמספר מעברי הלהב בהכנה להתנעה. בדף <span dir="ltr"><strong>Settings</strong></span> מופיעה האפשרות <span dir="ltr"><strong>Engine Start One Click</strong></span> להתנעה בלחיצה אחת.</p>
+
+<h3 id="קשר-וטרנספונדר-ב-vatsim"><a href="#קשר-וטרנספונדר-ב-vatsim">קשר וטרנספונדר ב־&#8288;<span dir="ltr">VATSIM</span></a></h3>
+
+<p dir="rtl">בטאבלט, דף <span dir="ltr"><strong>Aircraft Options</strong></span> שולט בהצגת יחידת הקשר והטרנספונדר שמאחורי המושב הקדמי. שלושת מפסקי היחידה, משמאל לימין, הם מפסק ראשי, מפסק ראשי לקשר ומפסק ראשי לטרנספונדר. לכל מכשיר יש גם מתג הפעלה משלו. לפני טיסה ברשת, ודא ששני המכשירים פעילים. ללא פיקוח, האזן לתדר הייעוץ שנקבע לשדה, או ל<span dir="ltr">UNICOM</span> אם אין כזה. בדוק מראש ותכנן תדרים אם יש כיסוי פיקוח בנתיב.</p>
+
+<h2 id="טבלאות-השוואה"><a href="#טבלאות-השוואה">טבלאות השוואה</a></h2>
+
+<h3 id="תצורה-ממדים-ומשקל"><a href="#תצורה-ממדים-ומשקל">תצורה, ממדים ומשקל</a></h3>
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="טבלת נתונים">
+<table dir="rtl" width="100%">
+<thead>
+<tr>
+<th dir="rtl" align="right" width="25%">מאפיין</th>
+<th dir="rtl" align="right" width="30%"><span dir="ltr">Cessna 172SP</span></th>
+<th dir="rtl" align="right" width="45%"><span dir="ltr">Piper J3C-65</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="rtl" align="right">מושבים</td>
+<td dir="rtl" align="right">ארבעה, בשתי שורות</td>
+<td dir="rtl" align="right">שניים בטנדם, מטיסים מהמושב האחורי בטיסת סולו</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">מוטת כנף</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">36.08&nbsp;ft</span>&nbsp;<span dir="ltr">[11.00&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">35.21&nbsp;ft</span>&nbsp;<span dir="ltr">[10.73&nbsp;m]</span></span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">אורך</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">27.17&nbsp;ft</span>&nbsp;<span dir="ltr">[8.28&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">22.38&nbsp;ft</span>&nbsp;<span dir="ltr">[6.82&nbsp;m]</span></span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">משקל המראה מרבי</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">2,550&nbsp;lb</span>&nbsp;<span dir="ltr">[1,157&nbsp;kg]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">1,220&nbsp;lb</span>&nbsp;<span dir="ltr">[553&nbsp;kg]</span></span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">מטען בתא, בכפוף למרכז הכובד</td>
+<td dir="rtl" align="right">עד <span dir="rtl"><span dir="ltr">120&nbsp;lb</span>&nbsp;<span dir="ltr">[54&nbsp;kg]</span></span> יחד</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">20&nbsp;lb</span>&nbsp;<span dir="ltr">[9.1&nbsp;kg]</span></span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="מנוע-דלק-והגאים"><a href="#מנוע-דלק-והגאים">מנוע, דלק והגאים</a></h3>
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="טבלת נתונים">
+<table dir="rtl" width="100%">
+<thead>
+<tr>
+<th dir="rtl" align="right" width="25%">מאפיין</th>
+<th dir="rtl" align="right" width="30%"><span dir="ltr">Cessna 172SP</span></th>
+<th dir="rtl" align="right" width="45%"><span dir="ltr">Piper J3C-65</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="rtl" align="right">מנוע והספק</td>
+<td dir="rtl" align="right"><span dir="ltr">Lycoming IO-360-L2A</span><br><span dir="ltr">180</span> כ״ס</td>
+<td dir="rtl" align="right"><span dir="ltr">Continental A-65</span><br><span dir="ltr">65</span> כ״ס</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">הכנת מנוע להתנעה</td>
+<td dir="rtl" align="right">הזרקת דלק עם משאבת עזר</td>
+<td dir="rtl" align="right">מאייד ופריימר ידני</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">מדחף</td>
+<td dir="rtl" align="right">שני להבים, פסיעה קבועה</td>
+<td dir="rtl" align="right">שני להבים, פסיעה קבועה</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">מכלים וקיבולת כוללת</td>
+<td dir="rtl" align="right">שני מכלי כנף, <span dir="rtl"><span dir="ltr">56&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[212.0&nbsp;L]</span></span></td>
+<td dir="rtl" align="right">מכל קדמי, <span dir="rtl"><span dir="ltr">12&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[45.4&nbsp;L]</span></span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">בקרת אספקת דלק</td>
+<td dir="rtl" align="right">בורר צד וברז ניתוק</td>
+<td dir="rtl" align="right">ברז פתיחה וסגירה</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">הפעלת הגאים</td>
+<td dir="rtl" align="right">הגה יד ודוושות</td>
+<td dir="rtl" align="right">מוט היגוי ודוושות</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">מדפים</td>
+<td dir="rtl" align="right">חשמליים, עד <span dir="ltr">30°</span></td>
+<td dir="rtl" align="right">ללא מדפים</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">כן נסע</td>
+<td dir="rtl" align="right">כן נסע תלת־אופני קבוע</td>
+<td dir="rtl" align="right">כן נסע קבוע עם גלגל זנב</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="מהירויות-וביצועים"><a href="#מהירויות-וביצועים">מהירויות וביצועים</a></h3>
+
+<p dir="rtl">מד המהירות בקאב מציג מייל לשעה. בעמודת הקאב מופיעים גם הערכים המקבילים בקשרים ובקמ״ש. <span dir="ltr">IAS</span> היא מהירות מכשיר. <span dir="ltr">CAS</span> היא מהירות אוויר מכוילת. נתוני השיוט והמהירות המרבית של הססנה הם עם חיפויי גלגלים.</p>
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="טבלת נתונים">
+<table dir="rtl" width="100%">
+<thead>
+<tr>
+<th dir="rtl" align="right" width="25%">מאפיין</th>
+<th dir="rtl" align="right" width="30%"><span dir="ltr">Cessna 172SP</span></th>
+<th dir="rtl" align="right" width="45%"><span dir="ltr">Piper J3C-65</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="rtl" align="right">הזדקרות בכנפיים מאוזנות</td>
+<td dir="rtl" align="right">נקי, ללא כוח — <span dir="rtl"><span dir="ltr">53&nbsp;KCAS</span>&nbsp;<span dir="ltr">[98&nbsp;kph]</span></span><br>מדפים מלאים, ללא כוח — <span dir="rtl"><span dir="ltr">48&nbsp;KCAS</span>&nbsp;<span dir="ltr">[89&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">38&nbsp;mph</span>&nbsp;<span dir="ltr">[61&nbsp;kph]</span></span><br><span dir="ltr">33</span> קשר</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">תחילת המראה רגילה</td>
+<td dir="rtl" align="right">הרמת גלגל אף — <span dir="rtl"><span dir="ltr">55&nbsp;KIAS</span>&nbsp;<span dir="ltr">[102&nbsp;kph]</span></span></td>
+<td dir="rtl" align="right">ניתוק במטוס עמוס<br><span dir="rtl"><span dir="ltr">39&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[63&nbsp;kph]</span></span> בקירוב<br><span dir="ltr">34 KIAS</span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">טיפוס מיטבי</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">74&nbsp;KIAS</span>&nbsp;<span dir="ltr">[137&nbsp;kph]</span></span><br>שיעור טיפוס מיטבי בגובה פני הים</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">55&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[89&nbsp;kph]</span></span><br><span dir="ltr">48 KIAS</span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">גישה רגילה</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">60&#8288;–&#8288;70&nbsp;KIAS</span>&nbsp;<span dir="ltr">[111&#8288;–&#8288;130&nbsp;kph]</span></span> עם מדפים מלאים</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">50&#8288;–&#8288;60&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[80&#8288;–&#8288;97&nbsp;kph]</span></span> לפי עומס ומשבים<br><span dir="ltr">43–52 KIAS</span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">יעד גלישה לאחר אובדן כוח</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">68&nbsp;KIAS</span>&nbsp;<span dir="ltr">[126&nbsp;kph]</span></span> במשקל מרבי</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">60&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[97&nbsp;kph]</span></span> בסימולטור<br><span dir="ltr">52 KIAS</span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">דוגמאות למהירות שיוט</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">124&nbsp;KTAS</span>&nbsp;<span dir="ltr">[230&nbsp;kph]</span></span><br><span dir="ltr">75%</span> כוח בגובה <span dir="rtl"><span dir="ltr">8,500&nbsp;ft</span>&nbsp;<span dir="ltr">[2,591&nbsp;m]</span></span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">73&nbsp;mph</span>&nbsp;<span dir="ltr">[117&nbsp;kph]</span></span> ב־&#8288;<span dir="ltr">2,150 RPM</span><br><span dir="ltr">63</span> קשר<br><span dir="rtl"><span dir="ltr">75&nbsp;mph</span>&nbsp;<span dir="ltr">[121&nbsp;kph]</span></span> בגובה <span dir="rtl"><span dir="ltr">3,000&nbsp;ft</span>&nbsp;<span dir="ltr">[914&nbsp;m]</span></span><br><span dir="ltr">65</span> קשר</td>
+</tr>
+<tr>
+<td dir="rtl" align="right">מהירות מרבית בטיסה אופקית</td>
+<td dir="rtl" align="right"><span dir="ltr">126</span> קשר <span dir="ltr">[233 kph]</span> בגובה פני הים</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">87&nbsp;mph</span>&nbsp;<span dir="ltr">[140&nbsp;kph]</span></span> בגובה <span dir="rtl"><span dir="ltr">3,000&nbsp;ft</span>&nbsp;<span dir="ltr">[914&nbsp;m]</span></span><br><span dir="ltr">76</span> קשר</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="מגבלות-מהירות"><a href="#מגבלות-מהירות">מגבלות מהירות</a></h3>
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="טבלת נתונים">
+<table dir="rtl" width="100%">
+<thead>
+<tr>
+<th dir="rtl" align="right" width="25%">מאפיין</th>
+<th dir="rtl" align="right" width="30%"><span dir="ltr">Cessna 172SP</span></th>
+<th dir="rtl" align="right" width="45%"><span dir="ltr">Piper J3C-65</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="rtl" align="right">מגבלה בטיסה אופקית או בטיפוס</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">129&nbsp;KIAS</span>&nbsp;<span dir="ltr">[239&nbsp;kph]</span></span> — שיוט מבני מרבי <span dir="ltr">(Vno)</span></td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">90&nbsp;mph&nbsp;CAS</span>&nbsp;<span dir="ltr">[145&nbsp;kph]</span></span><br><span dir="ltr">78 KCAS</span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right">מגבלה בגלישה או בצלילה</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">163&nbsp;KIAS</span>&nbsp;<span dir="ltr">[302&nbsp;kph]</span></span> — מהירות שאין לעבור <span dir="ltr">(Vne)</span> בכל מצב טיסה</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">122&nbsp;mph&nbsp;CAS</span>&nbsp;<span dir="ltr">[196&nbsp;kph]</span></span><br><span dir="ltr">106 KCAS</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="תכנון-והכנה-לטיסה"><a href="#תכנון-והכנה-לטיסה">תכנון והכנה לטיסה</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">נתיב ומזג אוויר — אמת מכשולים, התאמת מסלול ורוח.</li>
+<li dir="rtl">העמסה — טייס במושב האחורי בטיסת סולו. מקם נוסע אם מצטרף ובדוק משקל ומרכז כובד.</li>
+<li dir="rtl">דלק — חשב זמן טיסה לפי מהירות הקרקע המתוכננת, וכלול התנעה, טיפוס ורזרבה.</li>
+<li dir="rtl">טאבלט — אמת שמותקנים קשר, טרנספונדר ומתאם פנייה לפי תצורת הטיסה.</li>
+<li dir="rtl"><strong>קשר ותדרים — בדוק כיסוי פיקוח והכן את תדר הפיקוח או הייעוץ המתאים.</strong></li>
+</ol>
+
+<h2 id="בד-ח-לפני-התנעה"><a href="#בד-ח-לפני-התנעה">בד״ח לפני התנעה</a></h2>
+
+<p dir="rtl">מצב המטוס נשמר בין טיסות. בתחילת טיסה מחניה יש לבדוק בפועל את מצב הפקדים והציוד.</p>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">סדי גלגלים — התקן ואמת שהמטוס מאובטח.</li>
+<li dir="rtl">הצתה — <span dir="ltr">OFF</span>. מצערת — סגורה.</li>
+<li dir="rtl">ברז דלק — <span dir="ltr">ON</span>. בדוק מפלס דלק ומכסה סגור.</li>
+<li dir="rtl">חימום מאייד ואוויוניקה — <span dir="ltr">OFF</span>.</li>
+<li dir="rtl">שמן — בדוק כמות. יעד <span dir="rtl"><span dir="ltr">4&#8288;–&#8288;4.5&nbsp;US&nbsp;qt</span>&nbsp;<span dir="ltr">[3.8&#8288;–&#8288;4.3&nbsp;L]</span></span>. הטווח התקין בסימולטור הוא <span dir="rtl"><span dir="ltr">3.5&#8288;–&#8288;5.0&nbsp;US&nbsp;qt</span>&nbsp;<span dir="ltr">[3.3&#8288;–&#8288;4.7&nbsp;L]</span></span>.</li>
+<li dir="rtl">בדיקה חיצונית — בדוק נזילות ומצב מדחף, צמיגים, בלמים, בד הכנף וכבלי החיזוק בזנב.</li>
+<li dir="rtl">הגאים ופקדי מנוע — בדוק חופש תנועה.</li>
+</ol>
+
+<h2 id="בד-ח-התנעה-וחימום"><a href="#בד-ח-התנעה-וחימום">בד״ח התנעה וחימום</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">הצתה — אמת <span dir="ltr">OFF</span>. סדים — אמת מותקנים.</li>
+<li dir="rtl">פריימר — בדרך כלל אין צורך בפריימר מעל כ־<span dir="rtl"><span dir="ltr">15°C</span>&nbsp;<span dir="ltr">[59°F]</span></span>. מתחת לסף זה התחל במהלך אחד, מתחת לכ־<span dir="rtl"><span dir="ltr">5°C</span>&nbsp;<span dir="ltr">[41°F]</span></span> בשניים, ומתחת לכ־<span dir="rtl"><span dir="ltr">0°C</span>&nbsp;<span dir="ltr">[32°F]</span></span> בשלושה.</li>
+<li dir="rtl">מצערת — פתח כ־<span dir="rtl"><span dir="ltr">1.5&nbsp;in</span>&nbsp;<span dir="ltr">[38&nbsp;mm]</span></span>.</li>
+<li dir="rtl">מדחף — כשההצתה ב־&#8288;<span dir="ltr">OFF</span>, העבר שישה להבים, כשלושה סיבובים מלאים, להכנת המנוע.</li>
+<li dir="rtl">אזור המדחף — ודא פנוי. הצתה — <span dir="ltr">BOTH</span>.</li>
+<li dir="rtl">מדחף — גרור להב כלפי מטה בסימולטור. חזור לפי הצורך עד התנעה. במקרה של הצפה, עבור לבד״ח מנוע מוצף.</li>
+<li dir="rtl">לאחר התנעה — הורד לכ־&#8288;<span dir="ltr">650 RPM</span> ובדוק לחץ שמן. במנוע קר השאר מעט מצערת פתוחה והמתן להתחממות לפני העלאת סל״ד.</li>
+</ol>
+
+<h2 id="בד-ח-מנוע-מוצף"><a href="#בד-ח-מנוע-מוצף">בד״ח מנוע מוצף</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">הצתה — <span dir="ltr">OFF</span>.</li>
+<li dir="rtl">מצערת — פתוחה במלואה.</li>
+<li dir="rtl">מדחף — העבר עשרה להבים נגד כיוון השעון, כחמישה סיבובים מלאים.</li>
+<li dir="rtl">חזור לבד״ח ההתנעה.</li>
+</ol>
+
+<h2 id="בד-ח-הסעה"><a href="#בד-ח-הסעה">בד״ח הסעה</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">סדים וקשירות — הסר לפני תנועה. ודא שהנתיב פנוי.</li>
+<li dir="rtl"><strong>עם בקרה — בקש הסעה וקרא בחזרה את ההנחיות. ללא בקרה, דווח על ההסעה כשיש בכך תועלת לתנועות שכנות.</strong></li>
+<li dir="rtl">מצערת — פתח מעט כדי להתחיל לנוע, ואז הפחת כוח. הסע במהירות הליכה.</li>
+<li dir="rtl">הגה כיוון ובלמי עקב — בדוק תגובה בתחילת ההסעה.</li>
+<li dir="rtl">סריקה — הבט לצדדים סביב האף. בצע פניות מתונות לסירוגין כשיש מרווח. כוון את ההגאים בהתאם לרוח.</li>
+</ol>
+
+<h2 id="בד-ח-הרצת-מנוע-ולפני-המראה"><a href="#בד-ח-הרצת-מנוע-ולפני-המראה">בד״ח הרצת מנוע ולפני המראה</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">בעמדת ההרצה — עצור והחזק בבלמים. ודא שהשטח מאחורי המטוס פנוי.</li>
+<li dir="rtl">שמן — ודא לחץ תקין ומנוע חם לפני העלאת כוח.</li>
+<li dir="rtl">הצתה — <span dir="ltr">BOTH</span>. כוון ל־&#8288;<span dir="ltr">2,100 RPM</span> ובדוק <span dir="ltr">L</span> ו־&#8288;<span dir="ltr">R</span> כל אחד בתורו. ירידת סל״ד מרבית בכל צד היא <span dir="ltr">75 RPM</span>. החזר ל־&#8288;<span dir="ltr">BOTH</span>.</li>
+<li dir="rtl">חימום מאייד — הפעל בקצרה ובדוק ירידת סל״ד. סגור חימום ובדוק התאוששות.</li>
+<li dir="rtl">מצערת — סרק. ודא פעולה חלקה.</li>
+<li dir="rtl">ברז דלק — <span dir="ltr">ON</span>. חימום מאייד — <span dir="ltr">OFF</span>.</li>
+<li dir="rtl">הגאים — חופשיים ובכיוון הנכון. מקזז — כוון להמראה לפי העומס.</li>
+<li dir="rtl">דלת, חגורות ומושב קדמי — אבטח.</li>
+<li dir="rtl"><strong>עם בקרה — אמת מסלול והמתן לאישור כניסה והמראה. ללא בקרה, האזן לתנועות שכנות ודווח על הכניסה וההמראה.</strong></li>
+</ol>
+
+<h2 id="בד-ח-המראה-וטיפוס"><a href="#בד-ח-המראה-וטיפוס">בד״ח המראה וטיפוס</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">התיישר על הציר. שמור תיקון לרוח צד והעלה כוח באופן חלק.</li>
+<li dir="rtl">מצערת — פתוחה במלואה. אמת שהמנוע מפתח כוח, סל״ד ולחץ שמן תקינים. סל״ד המראה לפי מדריך פייפר הוא <span dir="ltr">2,300 RPM</span>.</li>
+<li dir="rtl">כשהמהירות עולה, הרם את הזנב בעדינות ושמור כיוון בדוושות.</li>
+<li dir="rtl">ניתוק — אפשר למטוס להתרומם. במטוס עמוס פייפר מציינת ניתוק בסביבות <span dir="rtl"><span dir="ltr">39&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[63&nbsp;kph]</span></span>. אם המסלול ומרווח המכשולים מאפשרים, האץ סמוך לקרקע לפני העלאת האף לטיפוס.</li>
+<li dir="rtl">טיפוס — <span dir="rtl"><span dir="ltr">55&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[89&nbsp;kph]</span></span>. עקוב אחר הסל״ד והטמפרטורות. הגבל מצערת פתוחה במלואה ל־&#8288;<span dir="ltr">3</span> דקות לפי מדריך פייפר.</li>
+<li dir="rtl"><strong>עם בקרה — דווח יציאה ועבור לתדר לפי ההנחיה. ללא בקרה, דווח כיוון יציאה כשיש בכך תועלת לתנועות שכנות.</strong></li>
+</ol>
+
+<h2 id="בד-ח-שיוט-והנמכה"><a href="#בד-ח-שיוט-והנמכה">בד״ח שיוט והנמכה</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">שיוט — התיישר, תן למהירות להתייצב וקזז. נקודת ייחוס של פייפר היא <span dir="ltr">2,150 RPM</span> לכ־<span dir="rtl"><span dir="ltr">73&nbsp;mph</span>&nbsp;<span dir="ltr">[117&nbsp;kph]</span></span>.</li>
+<li dir="rtl">דלק — השווה את יתרת הדלק המשוערת לחיווי המכל. נקודת ייחוס נפרדת לתכנון צריכת דלק בשיוט היא <span dir="rtl"><span dir="ltr">4.08&nbsp;US&nbsp;gal/h</span>&nbsp;<span dir="ltr">[15.4&nbsp;L/h]</span></span>.</li>
+<li dir="rtl">לפני הנמכה — תכנן גובה ומהירות, כוון מד גובה לפי לחץ השדה ובדוק את תנאי הכניסה להקפה.</li>
+<li dir="rtl">חימום מאייד — חום מלא לפני הפחתת כוח לסרק, לפני פעולה ממושכת מתחת ל־&#8288;<span dir="ltr">1,900 RPM</span> ובכל חשד לקרח. הפחת מצערת בהדרגה.</li>
+<li dir="rtl"><strong>עם בקרה — קבל הנחיית הצטרפות. ללא בקרה, דווח מיקום וכוונת הצטרפות לתנועות שכנות.</strong></li>
+</ol>
+
+<h2 id="בד-ח-לפני-נחיתה"><a href="#בד-ח-לפני-נחיתה">בד״ח לפני נחיתה</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">ברז דלק — <span dir="ltr">ON</span>. הצתה — <span dir="ltr">BOTH</span>.</li>
+<li dir="rtl">חימום מאייד — חום מלא לפני הפחתת כוח לגישה.</li>
+<li dir="rtl">חגורות ודלת — מאובטחות.</li>
+<li dir="rtl">גישה ללא מדפים — <span dir="rtl"><span dir="ltr">50&#8288;–&#8288;60&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[80&#8288;–&#8288;97&nbsp;kph]</span></span>, לפי העומס והמשבים. בחר נקודת נגיעה ושמור מרווח מכשולים.</li>
+<li dir="rtl"><strong>עם בקרה — קבל וקרא בחזרה אישור נחיתה. ללא בקרה, דווח על הפיינל ועל המסלול לתנועות שכנות.</strong></li>
+</ol>
+
+<h2 id="בד-ח-נחיתה-והליכה-סביב"><a href="#בד-ח-נחיתה-והליכה-סביב">בד״ח נחיתה והליכה סביב</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">נחיתה — שמור ציר ובטל סחיפה לפני המגע. בנחיתת שלוש נקודות, הבא את המטוס לתנוחה שבה הגלגלים הראשיים וגלגל הזנב נוגעים יחד. אחרי הנגיעה השאר סטיק לאחור.</li>
+<li dir="rtl">בנחיתה על הגלגלים הראשיים, מנע קפיצה חוזרת והורד את הזנב בשליטה כשהמהירות פוחתת.</li>
+<li dir="rtl">ריצת נחיתה — המשך בהגה הכיוון עד לעצירה. השתמש בבלמי עקב בעדינות לפי הצורך.</li>
+<li dir="rtl">גישה לא מיוצבת או החלטה ללכת סביב — פתח מצערת במלואה באופן חלק, עצור את השקיעה ושמור כיוון. חימום מאייד — <span dir="ltr">OFF</span> אם המנוע פועל חלק. בחשד לקרח, השאר חום מלא עד להתאוששות ובדוק שיש כוח לטיפוס.</li>
+<li dir="rtl">הליכה סביב — טפס ב־<span dir="rtl"><span dir="ltr">55&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[89&nbsp;kph]</span></span> כשיש כוח זמין ושמור מרווח מכשולים.</li>
+<li dir="rtl"><strong>עם בקרה — דווח הליכה סביב או פינוי מסלול לפי המצב. ללא בקרה, שדר את הפעולה לתנועות שכנות.</strong></li>
+</ol>
+
+<h2 id="בד-ח-כיבוי-ואבטחה"><a href="#בד-ח-כיבוי-ואבטחה">בד״ח כיבוי ואבטחה</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">עצור בעמדת החניה ואבטח את המטוס.</li>
+<li dir="rtl">מצערת — סרק.</li>
+<li dir="rtl">הצתה — <span dir="ltr">OFF</span>. אמת שהמנוע נעצר.</li>
+<li dir="rtl">ברז דלק — השאר ב־&#8288;<span dir="ltr">ON</span> בכיבוי שגרתי.</li>
+<li dir="rtl">קשר וטרנספונדר — <span dir="ltr">OFF</span>.</li>
+<li dir="rtl">סדי גלגלים וקשירות — התקן לפי הצורך.</li>
+</ol>
+
+<h2 id="בד-ח-אובדן-כוח-ונחיתה-ללא-כוח"><a href="#בד-ח-אובדן-כוח-ונחיתה-ללא-כוח">בד״ח אובדן כוח ונחיתה ללא כוח</a></h2>
+
+<ol dir="rtl" type="1">
+<li dir="rtl">בריצת המראה — סגור מצערת, שמור ציר ובלום עד עצירה.</li>
+<li dir="rtl">אחרי ניתוק בגובה נמוך — הורד אף ושמור <span dir="rtl"><span dir="ltr">60&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[97&nbsp;kph]</span></span> כיעד גלישה ראשוני. בחר שטח בהישג גלישה בגזרה הקדמית.</li>
+<li dir="rtl">בגובה שמאפשר בדיקה — שמור מהירות ובחר שטח לנחיתה. אמת ברז דלק <span dir="ltr">ON</span> והצתה <span dir="ltr">BOTH</span>. אם המנוע עדיין מסתובב ויש חשד לקרח או לירידת כוח, הפעל חימום מאייד מלא.</li>
+<li dir="rtl"><strong>אם יש זמן — הכרז </strong><span dir="ltr"><strong>MAYDAY</strong></span><strong> בפיקוח ודווח מיקום וכוונה. ללא פיקוח, דווח לתנועות שכנות על המיקום ועל כוונת נחיתת החירום.</strong></li>
+<li dir="rtl">כשמגיעים לשטח הנבחר — התאם את מהירות הגישה בטווח <span dir="rtl"><span dir="ltr">50&#8288;–&#8288;60&nbsp;mph&nbsp;IAS</span>&nbsp;<span dir="ltr">[80&#8288;–&#8288;97&nbsp;kph]</span></span> לעומס ולמשבים.</li>
+<li dir="rtl">כשהנחיתה מובטחת — ברז דלק <span dir="ltr">OFF</span>, הצתה <span dir="ltr">OFF</span>. הדק חגורות ושמור כיוון עד העצירה.</li>
+</ol>
+
+</div>
+  </main>
+  <section id="flight-screen" aria-label="מצב טיסה" hidden>
+    <div id="flight-content"></div>
+  </section>
+  <footer lang="en" dir="ltr">
+    <p>Guide text is licensed under <a href="https://github.com/cvfr-routemaster/hebrew-msfs2024-plane-manuals/blob/main/LICENSE">CC BY-NC-SA 4.0</a>.
+    Simulator screenshots are excluded from that license.</p>
+    <p>Microsoft Flight Simulator 2024 © Microsoft Corporation. Hebrew Aircraft Starter Kits for Simulated Flight was created under Microsoft's
+    "<a href="https://www.xbox.com/en-US/developers/rules">Game Content Usage Rules</a>" using assets from Microsoft Flight Simulator 2024, and it is not endorsed by or affiliated with Microsoft.</p>
+  </footer>
+</body>
+</html>

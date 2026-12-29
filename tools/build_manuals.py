@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 
 REPO = Path(__file__).resolve().parents[1]
@@ -16,7 +16,7 @@ GITHUB = "https://github.com/cvfr-routemaster/hebrew-msfs2024-plane-manuals"
 SITE = "https://cvfr-routemaster.github.io/hebrew-msfs2024-plane-manuals"
 HEADING = re.compile(r"(#{1,6}) (.+)")
 IMAGE = re.compile(r"!\[([^\]]+)\]\((assets/[a-zA-Z0-9][a-zA-Z0-9_.-]*\.(?:png|jpe?g|webp))\)")
-TAGS = set("div span p strong em ul ol li table thead tbody tr th td br".split())
+TAGS = set("div span p strong em ul ol li table thead tbody tr th td br a".split())
 ATTRIBUTES = set("lang dir type align width".split())
 
 PAGE = """<!doctype html>
@@ -154,6 +154,14 @@ class KitHTML(HTMLParser):
     """Accept the small set of HTML used by our GitHub manuals."""
 
     def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            links = [value for name, value in attrs if name == "href"]
+            if len(links) != 1 or not links[0]:
+                raise ValueError("Expected one HTTPS link target")
+            url = urlsplit(links[0])
+            if url.scheme != "https" or not url.hostname or url.username is not None:
+                raise ValueError("Only HTTPS links are supported")
+            attrs = [(name, value) for name, value in attrs if name != "href"]
         if tag not in TAGS or any(name not in ATTRIBUTES for name, _ in attrs):
             raise ValueError(f"Unsupported HTML: {self.get_starttag_text()}")
 
