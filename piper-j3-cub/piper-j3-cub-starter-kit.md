@@ -141,6 +141,11 @@
 <td dir="rtl" align="right">מכל קדמי, <span dir="rtl"><span dir="ltr">12&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[45.4&nbsp;L]</span></span></td>
 </tr>
 <tr>
+<td dir="rtl" align="right">צריכת דלק בשיוט</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">9.5&nbsp;US&nbsp;gal/h</span>&nbsp;<span dir="ltr">[36.0&nbsp;L/h]</span></span><br><span dir="ltr">2,500 RPM</span> בגובה <span dir="rtl"><span dir="ltr">4,000&nbsp;ft</span>&nbsp;<span dir="ltr">[1,219&nbsp;m]</span></span><br>תנאים תקניים, תערובת מדוללת</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">4.08&nbsp;US&nbsp;gal/h</span>&nbsp;<span dir="ltr">[15.4&nbsp;L/h]</span></span><br>נתון שיוט של פייפר</td>
+</tr>
+<tr>
 <td dir="rtl" align="right">בקרת אספקת דלק</td>
 <td dir="rtl" align="right">בורר צד וברז ניתוק</td>
 <td dir="rtl" align="right">ברז פתיחה וסגירה</td>
@@ -322,11 +327,42 @@
 
 <ol dir="rtl" type="1">
 <li dir="rtl">שיוט — התיישר, תן למהירות להתייצב וקזז. נקודת ייחוס של פייפר היא <span dir="ltr">2,150 RPM</span> לכ־<span dir="rtl"><span dir="ltr">73&nbsp;mph</span>&nbsp;<span dir="ltr">[117&nbsp;kph]</span></span>.</li>
-<li dir="rtl">דלק — השווה את יתרת הדלק המשוערת לחיווי המכל. נקודת ייחוס נפרדת לתכנון צריכת דלק בשיוט היא <span dir="rtl"><span dir="ltr">4.08&nbsp;US&nbsp;gal/h</span>&nbsp;<span dir="ltr">[15.4&nbsp;L/h]</span></span>.</li>
+<li dir="rtl">דלק — חשב יתרה לפי כמות הדלק בתחילת הטיסה וזמן הטיסה. חיווי המוט נועד לבדיקה גסה בלבד.</li>
 <li dir="rtl">לפני הנמכה — תכנן גובה ומהירות, כוון מד גובה לפי לחץ השדה ובדוק את תנאי הכניסה להקפה.</li>
 <li dir="rtl">חימום מאייד — חום מלא לפני הפחתת כוח לסרק, לפני פעולה ממושכת מתחת ל־&#8288;<span dir="ltr">1,900 RPM</span> ובכל חשד לקרח. הפחת מצערת בהדרגה.</li>
 <li dir="rtl"><strong>עם בקרה — קבל הנחיית הצטרפות. ללא בקרה, דווח מיקום וכוונת הצטרפות לתנועות שכנות.</strong></li>
 </ol>
+
+### צריכת דלק בשיוט בקאב
+
+<p dir="rtl">בסיס החישוב הוא נתון השיוט של פייפר, <span dir="rtl"><span dir="ltr">4.08&nbsp;US&nbsp;gal/h</span>&nbsp;<span dir="ltr">[15.4&nbsp;L/h]</span></span>. אמת כמות דלק לפני היציאה והוסף בנפרד דלק להתנעה, הסעה, טיפוס ורזרבה.</p>
+
+<table dir="rtl" width="100%">
+<thead>
+<tr>
+<th dir="rtl" align="right" width="40%">זמן בשיוט</th>
+<th dir="rtl" align="right" width="60%">דלק משוער שנצרך</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="rtl" align="right" width="4000"><span dir="ltr">15</span> דקות</td>
+<td dir="rtl" align="right" width="6000"><span dir="rtl"><span dir="ltr">1.02&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[3.9&nbsp;L]</span></span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right"><span dir="ltr">30</span> דקות</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">2.04&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[7.7&nbsp;L]</span></span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right"><span dir="ltr">45</span> דקות</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">3.06&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[11.6&nbsp;L]</span></span></td>
+</tr>
+<tr>
+<td dir="rtl" align="right"><span dir="ltr">60</span> דקות</td>
+<td dir="rtl" align="right"><span dir="rtl"><span dir="ltr">4.08&nbsp;US&nbsp;gal</span>&nbsp;<span dir="ltr">[15.4&nbsp;L]</span></span></td>
+</tr>
+</tbody>
+</table>
 
 ## בד״ח לפני נחיתה
 

@@ -344,6 +344,10 @@ document.addEventListener("DOMContentLoaded", () => {
       const references = cruise ? setup.cruise.references.flatMap(referenceBlocks) : [];
       const below = group?.lastBelow ? procedures.at(-1) : undefined;
       let columns = below ? procedures.slice(0, -1) : procedures;
+      if (group?.columnBreak) {
+        const split = group.columnBreak;
+        columns = [columns.slice(0, split).flat(), columns.slice(split).flat()];
+      }
       if (cruise && setup.cruise.tableBeforeSteps) {
         const [title, ...cruiseBlocks] = procedures[0];
         const steps = cruiseBlocks.findIndex(block => block.matches("ol"));
